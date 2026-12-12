@@ -21,6 +21,10 @@ export function FloatingContactDock({ lang }: { lang: LangCode }) {
   const items = getContactChannels(lang);
 
   useEffect(() => {
+    if (window.matchMedia("(max-width: 767px)").matches) setIsOpen(false);
+  }, []);
+
+  useEffect(() => {
     const onMenuState = (e: Event) => {
       const custom = e as CustomEvent<{ open?: boolean }>;
       setHiddenByMobileMenu(Boolean(custom.detail?.open));
