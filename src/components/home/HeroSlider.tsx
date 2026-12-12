@@ -18,27 +18,15 @@ export function HeroSlider({ lang }: { lang: LangCode }) {
 
   const [desktopIdx, setDesktopIdx] = useState(0);
   const [mobileIdx, setMobileIdx] = useState(0);
-  const [allowAuto, setAllowAuto] = useState(false);
-  const pausedRef = useRef(false);
   const touchStartX = useRef<number | null>(null);
 
   useEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const sync = () => setAllowAuto(!mq.matches);
-    sync();
-    mq.addEventListener("change", sync);
-    return () => mq.removeEventListener("change", sync);
-  }, []);
-
-  useEffect(() => {
-    if (!allowAuto) return;
     const id = window.setInterval(() => {
-      if (pausedRef.current || document.visibilityState !== "visible") return;
       setDesktopIdx((i) => (i + 1) % slides.length);
       setMobileIdx((i) => (i + 1) % mobileImages.length);
     }, 5000);
     return () => window.clearInterval(id);
-  }, [allowAuto, slides.length, mobileImages.length]);
+  }, [slides.length, mobileImages.length]);
 
   const stepDesktop = (delta: number) =>
     setDesktopIdx((i) => (i + delta + slides.length) % slides.length);
@@ -53,18 +41,6 @@ export function HeroSlider({ lang }: { lang: LangCode }) {
         role="region"
         aria-roledescription="carousel"
         aria-label={viEn(lang, "Giới thiệu Danama Spa", "Introducing Danama Spa")}
-        onMouseEnter={() => {
-          pausedRef.current = true;
-        }}
-        onMouseLeave={() => {
-          pausedRef.current = false;
-        }}
-        onFocusCapture={() => {
-          pausedRef.current = true;
-        }}
-        onBlurCapture={() => {
-          pausedRef.current = false;
-        }}
       >
         {slides.map((slide, idx) => {
           const active = idx === desktopIdx;
