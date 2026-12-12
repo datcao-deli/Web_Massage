@@ -36,7 +36,7 @@ export function HeroSlider({ lang }: { lang: LangCode }) {
       if (pausedRef.current || document.visibilityState !== "visible") return;
       setDesktopIdx((i) => (i + 1) % slides.length);
       setMobileIdx((i) => (i + 1) % mobileImages.length);
-    }, 6500);
+    }, 5000);
     return () => window.clearInterval(id);
   }, [allowAuto, slides.length, mobileImages.length]);
 
