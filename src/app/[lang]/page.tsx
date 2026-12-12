@@ -18,8 +18,8 @@ export async function generateMetadata({
     ),
     description: viEn(
       lang,
-      "Danama Spa & Massage tại 274 Đường 2 Tháng 9, Hải Châu, Đà Nẵng. Hotline 0346277721, 21 liệu trình trị liệu, giá niêm yết đã gồm tip.",
-      "Danama Spa & Massage at 274 2 Thang 9 Street, Hai Chau, Da Nang. Hotline 0346277721, 21 signature therapies, tips included."
+      "Danama Spa & Massage tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng. Hotline 0766780495, 21 liệu trình trị liệu, giá niêm yết đã gồm tip.",
+      "Danama Spa & Massage at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang. Hotline 0766780495, 21 signature therapies, tips included."
     ),
   };
 }

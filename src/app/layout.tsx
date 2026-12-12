@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s | Danama Spa Da Nang",
   },
   description:
-    "Top-rated massage & spa sanctuary in Da Nang (274 2 Thang 9 Street, Hai Chau). Aroma, Warm Bamboo, Thai, Shiatsu, Herbal Head Spa & Dermalogica facials. Tips included.",
+    "Top-rated massage & spa sanctuary in Da Nang (274 2 Thang 9 Street, Hoa Cuong Ward). Aroma, Warm Bamboo, Thai, Shiatsu, Herbal Head Spa & Dermalogica facials. Tips included.",
   icons: {
     icon: SITE_FAVICON_URL,
     shortcut: SITE_FAVICON_URL,
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: "Danama Spa Da Nang — Massage & Wellness in Da Nang",
     description:
-      "274 2 Thang 9 Street, Da Nang · Hotline 0346277721 · Transparent prices with tips included.",
+      "274 2 Thang 9 Street, Da Nang · Hotline 0766780495 · Transparent prices with tips included.",
   },
 };
 

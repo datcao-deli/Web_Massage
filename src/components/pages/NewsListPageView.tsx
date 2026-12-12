@@ -355,9 +355,9 @@ export function NewsListPageView({
                       <Icon name="calendar" />
                       <span>{viEn(lang, "Đặt lịch ngay", "Book Now")}</span>
                     </BookingTriggerButton>
-                    <a href="tel:0346277721" className="btn btn-ghost btn-block btn-sm">
+                    <a href="tel:0766780495" className="btn btn-ghost btn-block btn-sm">
                       <Icon name="phone" />
-                      <span>0346277721</span>
+                      <span>0766780495</span>
                     </a>
                   </div>
                 </section>

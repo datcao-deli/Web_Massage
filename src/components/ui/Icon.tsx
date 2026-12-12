@@ -119,10 +119,17 @@ export function ChannelBadgeIcon({
   channel,
   size = 44,
 }: {
-  channel: "phone" | "whatsapp" | "line" | "messenger" | "wechat" | "kakao";
+  channel: "zalo" | "phone" | "whatsapp" | "line" | "messenger" | "wechat" | "kakao";
   size?: number;
 }) {
   switch (channel) {
+    case "zalo":
+      return (
+        <svg width={size} height={size} viewBox="0 0 44 44" aria-hidden="true">
+          <circle cx="22" cy="22" r="21" fill="#0068ff" />
+          <text x="22" y="26" textAnchor="middle" fill="white" fontSize="13" fontWeight="700">Zalo</text>
+        </svg>
+      );
     case "phone":
       return (
         <svg width={size} height={size} viewBox="0 0 44 44" aria-hidden="true">

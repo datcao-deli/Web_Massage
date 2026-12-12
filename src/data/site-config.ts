@@ -4,13 +4,16 @@ import type { BranchInfo, LangCode, NavItem, TopBarConfig } from "@/types/spa";
 
 export const SITE_URL = "https://danamaspa.vn";
 export const SITE_NAME = "Danama Spa Da Nang";
-export const SITE_EMAIL = "demo@danamaspa.vn";
-export const SITE_PHONE_DISPLAY = "0346277721";
-export const SITE_PHONE_TEL = "tel:0346277721";
-export const SITE_ADDRESS_VI = "274 Đường 2 Tháng 9, Đà Nẵng";
-export const SITE_ADDRESS_EN = "274 2 Thang 9 Street, Da Nang";
+export const SITE_COMPANY_NAME = "Công ty TNHH Thẩm Mỹ Viện Quốc Tế Danama – Nha khoa Quốc tế Danama";
+export const SITE_SLOGAN = "DANAMA - CÙNG PHÁT TRIỂN, CÙNG KIẾN TẠO GIÁ TRỊ.";
+export const SITE_ZALO_URL = "https://zalo.me/0766780495";
+export const SITE_EMAIL = "thammyviennhakhoaquoctedanama@gmail.com";
+export const SITE_PHONE_DISPLAY = "076 678 0495";
+export const SITE_PHONE_TEL = "tel:0766780495";
+export const SITE_ADDRESS_VI = "274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng";
+export const SITE_ADDRESS_EN = "274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang";
 export const SITE_MAP_URL =
-  "https://maps.google.com/?q=274+Duong+2+Thang+9,+Hai+Chau,+Da+Nang";
+  "https://maps.google.com/?q=274+Duong+2+Thang+9,+Hoa+Cuong,+Da+Nang";
 export const SITE_LOGO_URL = "/images/brand/logo-danama.png";
 export const SITE_LOGO_LIGHT_URL = "/images/brand/logo-danama-light.png";
 export const SITE_FAVICON_URL = "/images/brand/logo-icon.png";
@@ -167,8 +170,8 @@ export function getBranches(lang: LangCode): BranchInfo[] {
       streetLabel: lang === "vi" ? "Đường 2 Tháng 9" : "2 Thang 9 Street",
       address:
         lang === "vi"
-          ? "274 Đường 2 Tháng 9, Hải Châu, Đà Nẵng, Việt Nam"
-          : "274 2 Thang 9 Street, Hai Chau, Da Nang, Vietnam",
+          ? "274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng, Việt Nam"
+          : "274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang, Vietnam",
       hours: lang === "vi" ? "9:00 – 23:45 hằng ngày" : "9:00 AM - 11:45 PM daily",
       hotline: SITE_PHONE_DISPLAY,
       telHref: SITE_PHONE_TEL,
@@ -177,7 +180,7 @@ export function getBranches(lang: LangCode): BranchInfo[] {
       reviewUrl: SITE_MAP_URL,
       mapUrl: SITE_MAP_URL,
       mapEmbedUrl:
-        "https://maps.google.com/maps?q=274+Duong+2+Thang+9,+Hai+Chau,+Da+Nang&t=&z=16&ie=UTF8&iwloc=&output=embed",
+        "https://maps.google.com/maps?q=274+Duong+2+Thang+9,+Hoa+Cuong,+Da+Nang&t=&z=16&ie=UTF8&iwloc=&output=embed",
       image: "/images/danama/danama_hero_lobby.jpg",
       note: viEn(
         lang,
@@ -189,7 +192,7 @@ export function getBranches(lang: LangCode): BranchInfo[] {
 }
 
 export interface ContactChannelItem {
-  key: "phone" | "whatsapp" | "line" | "messenger" | "wechat" | "kakao";
+  key: "zalo" | "phone" | "whatsapp" | "line" | "messenger" | "wechat" | "kakao";
   label: string;
   subtitle: string;
   href: string;
@@ -197,6 +200,12 @@ export interface ContactChannelItem {
 
 export function getContactChannels(lang: LangCode): ContactChannelItem[] {
   return [
+    {
+      key: "zalo",
+      label: `Zalo ${SITE_PHONE_DISPLAY}`,
+      subtitle: SITE_PHONE_DISPLAY,
+      href: SITE_ZALO_URL,
+    },
     {
       key: "phone",
       label: lang === "vi" ? `Gọi ${SITE_PHONE_DISPLAY}` : `Call ${SITE_PHONE_DISPLAY}`,

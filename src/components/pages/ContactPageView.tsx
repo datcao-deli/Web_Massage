@@ -8,6 +8,8 @@ import { ChannelBadgeIcon, Icon } from "@/components/ui/Icon";
 import {
   FOOTER_QR_CARDS,
   SITE_EMAIL,
+  SITE_COMPANY_NAME,
+  SITE_SLOGAN,
   getBranches,
   getContactChannels,
 } from "@/data/site-config";
@@ -33,15 +35,16 @@ export function ContactPageView({ lang }: { lang: LangCode }) {
                 <li aria-current="page">{viEn(lang, "Liên hệ", "Contact")}</li>
               </ol>
             </nav>
-            <p className="kicker kicker-l">DANAMA SPA · DA NANG</p>
+            <p className="kicker kicker-l">{SITE_COMPANY_NAME}</p>
             <h1 className="public-page-h1-accent">
               {viEn(lang, "Liên Hệ & Chỉ Đường Danama Spa", "Contact & Visit Danama Spa Da Nang")}
             </h1>
+            <p className="tc-lead">{SITE_SLOGAN}</p>
             <p className="tc-lead">
               {viEn(
                 lang,
-                "Tọa lạc tại 274 Đường 2 Tháng 9, Hải Châu, Đà Nẵng. Liên hệ trực tiếp qua Hotline 0346277721 hoặc đặt lịch trực tuyến nhanh chóng.",
-                "Located at 274 2 Thang 9 Street, Hai Chau, Da Nang. Reach our reception via Hotline 0346277721 or reserve online."
+                "Tọa lạc tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng. Liên hệ trực tiếp qua Hotline/Zalo 076 678 0495 hoặc đặt lịch trực tuyến nhanh chóng.",
+                "Located at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang. Reach our reception via Hotline/Zalo 076 678 0495 or reserve online."
               )}
             </p>
           </div>

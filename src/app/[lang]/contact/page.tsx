@@ -14,8 +14,8 @@ export async function generateMetadata({
     title: viEn(lang, "Liên Hệ Danama Spa Đà Nẵng", "Contact Danama Spa Da Nang"),
     description: viEn(
       lang,
-      "Bản đồ chỉ đường 274 Đường 2 Tháng 9, Hải Châu, Đà Nẵng, hotline 0346277721.",
-      "Maps & directions for 274 2 Thang 9 Street, Hai Chau, Da Nang, hotline 0346277721."
+      "Bản đồ chỉ đường 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng, hotline 0766780495.",
+      "Maps & directions for 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang, hotline 0766780495."
     ),
   };
 }

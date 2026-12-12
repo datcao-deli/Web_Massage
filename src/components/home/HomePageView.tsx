@@ -106,8 +106,8 @@ export function HomePageView({ lang }: { lang: LangCode }) {
               <p className="text-base leading-relaxed text-[#6b625a]">
                 {viEn(
                   lang,
-                  "Tọa lạc tại 274 Đường 2 Tháng 9, Hải Châu, Đà Nẵng. Chúng tôi kết hợp kỹ thuật trị liệu phương Đông cổ truyền, thảo dược núi Trà My, tinh dầu thiên nhiên và mỹ phẩm Dermalogica chính hãng — với bảng giá minh bạch đã bao gồm tip.",
-                  "Located at 274 2 Thang 9 Street, Hai Chau, Da Nang. We unite Eastern wellness rituals, Tra My highland botanicals, pure essential oils, and authentic Dermalogica skincare — with transparent tip-inclusive pricing."
+                  "Tọa lạc tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng. Chúng tôi kết hợp kỹ thuật trị liệu phương Đông cổ truyền, thảo dược núi Trà My, tinh dầu thiên nhiên và mỹ phẩm Dermalogica chính hãng — với bảng giá minh bạch đã bao gồm tip.",
+                  "Located at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang. We unite Eastern wellness rituals, Tra My highland botanicals, pure essential oils, and authentic Dermalogica skincare — with transparent tip-inclusive pricing."
                 )}
               </p>
               <div className="flex flex-wrap gap-3 pt-1">
@@ -326,8 +326,8 @@ export function HomePageView({ lang }: { lang: LangCode }) {
                 title: viEn(lang, "Vị trí trung tâm", "Central location"),
                 desc: viEn(
                   lang,
-                  "Tọa lạc tại 274 Đường 2 Tháng 9, Hải Châu, Đà Nẵng.",
-                  "Located at 274 2 Thang 9 Street, Hai Chau, Da Nang."
+                  "Tọa lạc tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng.",
+                  "Located at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang."
                 ),
               },
               {
@@ -569,12 +569,12 @@ export function HomePageView({ lang }: { lang: LangCode }) {
               <p className="text-sm leading-relaxed text-[#6b625a]">
                 {viEn(
                   lang,
-                  "Danama Spa & Massage tại 274 Đường 2 Tháng 9, Hải Châu, Đà Nẵng — giá đã gồm tip, hỗ trợ gửi hành lý, phòng tắm miễn phí và mở cửa đến 23:45 mỗi ngày.",
-                  "Danama Spa & Massage at 274 2 Thang 9 Street, Hai Chau, Da Nang — tips included, private rooms, luggage storage, complimentary showers, and late hours until 11:45 PM."
+                  "Danama Spa & Massage tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng — giá đã gồm tip, hỗ trợ gửi hành lý, phòng tắm miễn phí và mở cửa đến 23:45 mỗi ngày.",
+                  "Danama Spa & Massage at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang — tips included, private rooms, luggage storage, complimentary showers, and late hours until 11:45 PM."
                 )}
               </p>
               <div className="flex flex-wrap gap-3 pt-2">
-                <a className="btn btn-line" href="tel:0346277721">
+                <a className="btn btn-line" href="tel:0766780495">
                   <Icon name="phone" />
                   {viEn(lang, "Gọi cho chúng tôi", "Call us")}
                 </a>
@@ -604,15 +604,15 @@ export function HomePageView({ lang }: { lang: LangCode }) {
               <p className="text-sm leading-relaxed text-[#6b625a]">
                 {viEn(
                   lang,
-                  "274 Đường 2 Tháng 9, Hải Châu, Đà Nẵng · Mở cửa mỗi ngày 9:00 – 23:45.",
-                  "274 2 Thang 9 Street, Hai Chau, Da Nang · Open daily 9:00 AM – 11:45 PM."
+                  "274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng · Mở cửa mỗi ngày 9:00 – 23:45.",
+                  "274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang · Open daily 9:00 AM – 11:45 PM."
                 )}
               </p>
               <div className="space-y-2 text-sm font-semibold text-[#1b3d2e]">
                 <p>
                   Hotline:{" "}
-                  <a href="tel:0346277721" className="text-[#976b68] hover:underline">
-                    0346277721
+                  <a href="tel:0766780495" className="text-[#976b68] hover:underline">
+                    0766780495
                   </a>
                 </p>
               </div>

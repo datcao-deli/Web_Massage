@@ -18,8 +18,8 @@ export async function generateMetadata({
     ),
     description: viEn(
       lang,
-      "Trải nghiệm massage trị liệu tại 274 Đường 2 Tháng 9, Hải Châu, Đà Nẵng.",
-      "Trusted massage sanctuary at 274 2 Thang 9 Street, Hai Chau, Da Nang."
+      "Trải nghiệm massage trị liệu tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng.",
+      "Trusted massage sanctuary at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang."
     ),
   };
 }

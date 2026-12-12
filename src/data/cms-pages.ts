@@ -73,10 +73,9 @@ export const POLICY_PAGES: CmsPageRecord[] = [
         <p>Chúng tôi cam kết <strong>KHÔNG chia sẻ, bán hoặc cho thuê</strong> thông tin cá nhân của quý khách cho bất kỳ bên thứ ba nào vì mục đích thương mại. Quý khách có toàn quyền yêu cầu kiểm tra, cập nhật hoặc xóa dữ liệu bất kỳ lúc nào; mọi khiếu nại được xử lý tối đa trong <strong>03 ngày làm việc</strong>.</p>
         <h2>4. Đơn vị quản lý thông tin</h2>
         <ul>
-          <li><strong>Tên doanh nghiệp:</strong> CÔNG TY TNHH DANAMA RELAX SPA</li>
-          <li><strong>Mã số doanh nghiệp:</strong> 0400000000 (Demo) (Sở KH&ĐT TP. Đà Nẵng cấp ngày 29/07/2025)</li>
-          <li><strong>Địa chỉ trụ sở:</strong> 274 Đường 2 Tháng 9, Quận Hải Châu, Thành phố Đà Nẵng, Việt Nam</li>
-          <li><strong>Hotline CSKH:</strong> 0346277721 · <strong>Email:</strong> demo@danamaspa.vn</li>
+          <li><strong>Tên doanh nghiệp:</strong> Công ty TNHH Thẩm Mỹ Viện Quốc Tế Danama – Nha khoa Quốc tế Danama</li>
+          <li><strong>Địa chỉ trụ sở:</strong> 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng, Việt Nam</li>
+          <li><strong>Hotline CSKH:</strong> 0766780495 · <strong>Email:</strong> thammyviennhakhoaquoctedanama@gmail.com</li>
         </ul>
       `,
       en: `
@@ -87,9 +86,9 @@ export const POLICY_PAGES: CmsPageRecord[] = [
           <li>Providing responsive front-desk assistance before and after your spa session.</li>
         </ul>
         <h2>2. Zero Third-Party Sale</h2>
-        <p>We <strong>never sell, rent, or trade</strong> guest contact information. You may request access, edits, or deletion of your booking data at any time via <strong>demo@danamaspa.vn</strong> or <strong>0346277721</strong> (processed within 3 business days).</p>
+        <p>We <strong>never sell, rent, or trade</strong> guest contact information. You may request access, edits, or deletion of your booking data at any time via <strong>thammyviennhakhoaquoctedanama@gmail.com</strong> or <strong>0766780495</strong> (processed within 3 business days).</p>
         <h2>3. Data Controller</h2>
-        <p><strong>DANAMA RELAX SPA CO., LTD</strong> · Tax ID: 0400000000 (Demo) · 274 2 Thang 9 Street, Hai Chau District, Da Nang City, Vietnam.</p>
+        <p><strong>Công ty TNHH Thẩm Mỹ Viện Quốc Tế Danama – Nha khoa Quốc tế Danama</strong> · 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang City, Vietnam.</p>
       `,
     },
   },
@@ -118,7 +117,7 @@ export const POLICY_PAGES: CmsPageRecord[] = [
         <h2>2. Chính sách giao nhận điện tử</h2>
         <ul>
           <li>Danama Spa thực hiện gửi xác nhận dưới dạng vé điện tử (E-voucher / Booking Confirmation) qua email trong vòng <strong>05 phút</strong> (tối đa 30 phút vào giờ cao điểm).</li>
-          <li>Mọi hỗ trợ cấp lại mã xác nhận xin liên hệ Hotline <strong>0346277721</strong> hoặc <strong>demo@danamaspa.vn</strong>.</li>
+          <li>Mọi hỗ trợ cấp lại mã xác nhận xin liên hệ Hotline <strong>0766780495</strong> hoặc <strong>thammyviennhakhoaquoctedanama@gmail.com</strong>.</li>
         </ul>
       `,
       en: `
@@ -131,7 +130,7 @@ export const POLICY_PAGES: CmsPageRecord[] = [
           <li><strong>Step 4 – Electronic Confirmation:</strong> Receive your Booking Code and appointment summary electronically (typically within 5 minutes).</li>
         </ul>
         <h2>2. Support</h2>
-        <p>Need help modifying your appointment? Reach our front desk daily at <strong>0346277721</strong> or <strong>demo@danamaspa.vn</strong>.</p>
+        <p>Need help modifying your appointment? Reach our front desk daily at <strong>0766780495</strong> or <strong>thammyviennhakhoaquoctedanama@gmail.com</strong>.</p>
       `,
     },
   },
@@ -163,7 +162,7 @@ export const POLICY_PAGES: CmsPageRecord[] = [
           <li><strong>Đổi sang liệu trình khác:</strong> Hỗ trợ khi thông báo trước tối thiểu 24 giờ với liệu trình có giá trị tương đương hoặc cao hơn.</li>
         </ul>
         <h2>3. Liên hệ hỗ trợ</h2>
-        <p>Vui lòng cung cấp Booking Code qua Hotline <strong>0346277721</strong> hoặc email <strong>demo@danamaspa.vn</strong>.</p>
+        <p>Vui lòng cung cấp Booking Code qua Hotline <strong>0766780495</strong> hoặc email <strong>thammyviennhakhoaquoctedanama@gmail.com</strong>.</p>
       `,
       en: `
         <p>To help our therapists prepare each private suite thoughtfully, please review our cancellation and rescheduling guidelines below.</p>
@@ -179,7 +178,7 @@ export const POLICY_PAGES: CmsPageRecord[] = [
           <li><strong>Within 24 hours:</strong> 10% rescheduling fee applies.</li>
         </ul>
         <h2>3. Contact Desk</h2>
-        <p>Quote your Booking Code via <strong>0346277721</strong> or <strong>demo@danamaspa.vn</strong>.</p>
+        <p>Quote your Booking Code via <strong>0766780495</strong> or <strong>thammyviennhakhoaquoctedanama@gmail.com</strong>.</p>
       `,
     },
   },

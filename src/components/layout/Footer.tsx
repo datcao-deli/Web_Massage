@@ -4,6 +4,11 @@ import {
   FOOTER_BADGES,
   FOOTER_QR_CARDS,
   SITE_EMAIL,
+  SITE_COMPANY_NAME,
+  SITE_SLOGAN,
+  SITE_ZALO_URL,
+  SITE_ADDRESS_VI,
+  SITE_ADDRESS_EN,
   SITE_LOGO_LIGHT_URL,
   SITE_MAP_URL,
   SITE_PHONE_DISPLAY,
@@ -64,22 +69,23 @@ export function Footer({ lang }: { lang: LangCode }) {
                 className="h-12 w-auto object-contain"
               />
             </Link>
+            <p className="text-sm font-semibold text-[#d7c2c0]">{SITE_SLOGAN}</p>
             <p className="text-sm text-[#e8e3de]/80">
               {viEn(lang, "Giờ mở cửa:", "Working hours:")} {topBar.hours}
             </p>
             <div className="space-y-3 text-sm text-[#f4f1ed]/85">
               <div>
-                <p className="font-semibold text-[#d7c2c0]">Danama Spa &amp; Massage</p>
+                <p className="font-semibold text-[#d7c2c0]">{SITE_COMPANY_NAME}</p>
                 <p className="text-[#e8e3de]/75">
                   {isVi
-                    ? "274 Đường 2 Tháng 9, Hải Châu, Đà Nẵng"
-                    : "274 2 Thang 9 Street, Hai Chau, Da Nang, Vietnam"}
+                    ? SITE_ADDRESS_VI
+                    : SITE_ADDRESS_EN}
                 </p>
               </div>
             </div>
             <div className="space-y-1.5 text-sm text-[#e8e3de]/80">
               <p>
-                <a href={`mailto:${SITE_EMAIL}`} className="transition hover:text-[#d7c2c0]">
+                <a href={`mailto:${SITE_EMAIL}`} className="break-all transition hover:text-[#d7c2c0]">
                   {SITE_EMAIL}
                 </a>
               </p>
@@ -88,7 +94,7 @@ export function Footer({ lang }: { lang: LangCode }) {
                   {SITE_PHONE_DISPLAY}
                 </a>
               </p>
-              <p className="text-[#e8e3de]/65">Kakao ID: demo · WhatsApp / Line / WeChat: demo</p>
+              <p><a href={SITE_ZALO_URL} target="_blank" rel="noopener noreferrer">Hotline/Zalo: {SITE_PHONE_DISPLAY}</a></p>
             </div>
           </div>
 
