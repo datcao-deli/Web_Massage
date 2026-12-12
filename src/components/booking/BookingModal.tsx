@@ -47,7 +47,7 @@ export function BookingModal({
   const [rows, setRows] = useState<BookingServiceRow[]>([]);
   const [selectedCategory, setSelectedCategory] = useState("all");
   const [expandedServiceId, setExpandedServiceId] = useState<number | null>(null);
-  const [selectedBranchId, setSelectedBranchId] = useState<number | null>(1);
+  const selectedBranchId = branches[0]?.id ?? null;
   const [scheduleDate, setScheduleDate] = useState<string>("");
   const [scheduleTime, setScheduleTime] = useState<string>("");
   const [fullName, setFullName] = useState("");
@@ -79,7 +79,6 @@ export function BookingModal({
         setRows(parsed.bookingServices.slice(0, MAX_BOOKING_SERVICES));
       }
       if (typeof parsed.branchId === "number") {
-        setSelectedBranchId(branches.some((b) => b.id === parsed.branchId) ? parsed.branchId : (branches[0]?.id ?? 1));
       }
       if (typeof parsed.scheduleDate === "string") setScheduleDate(parsed.scheduleDate);
       if (typeof parsed.scheduleTime === "string") setScheduleTime(parsed.scheduleTime);
@@ -688,48 +687,12 @@ export function BookingModal({
                   onToggle={() => setActiveStepOverride("schedule")}
                 >
                   <div className="space-y-5">
-                    {/* Branch */}
-                    <div>
-                      <p className="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#8d857e]">
-                        {t(lang, "bookingPopup.branchSelection.title")}
-                      </p>
-                      <div className={branches.length > 1 ? "grid gap-3 sm:grid-cols-2" : "grid gap-3 grid-cols-1"}>
-                        {branches.map((branch) => (
-                          <button
-                            key={branch.id}
-                            type="button"
-                            onClick={() => setSelectedBranchId(branch.id)}
-                            aria-pressed={selectedBranchId === branch.id}
-                            className={`flex cursor-pointer items-center gap-3 rounded-2xl border p-3 text-left transition ${
-                              selectedBranchId === branch.id
-                                ? "border-[#976b68] bg-[#e8e3de] shadow-sm"
-                                : "border-[#d6cec8] bg-white hover:border-[#aa837f]"
-                            }`}
-                          >
-                            <img
-                              src={branch.image}
-                              alt=""
-                              width={52}
-                              height={52}
-                              className="h-13 w-13 shrink-0 rounded-xl object-cover"
-                            />
-                            <div className="min-w-0">
-                              <p className="truncate text-sm font-bold text-[#1b3d2e]">
-                                {branch.title}
-                              </p>
-                              <p className="line-clamp-2 text-xs text-[#6b625a]">
-                                {branch.address}
-                              </p>
-                            </div>
-                          </button>
-                        ))}
+                    {selectedBranch && (
+                      <div className="rounded-2xl border border-[#d6cec8] bg-[#e8e3de] p-3">
+                        <p className="text-sm font-bold text-[#1b3d2e]">{selectedBranch.title}</p>
+                        <p className="mt-1 text-xs text-[#6b625a]">{selectedBranch.address}</p>
                       </div>
-                      {fieldErrors.branch && (
-                        <p className="mt-1.5 text-xs font-semibold text-red-600">
-                          {fieldErrors.branch}
-                        </p>
-                      )}
-                    </div>
+                    )}
 
                     {/* Date */}
                     <div>
@@ -879,9 +842,14 @@ export function BookingModal({
                             setPhone(e.target.value);
                             clearContactError("phone");
                           }}
-                          placeholder="+84 912 345 678"
+                          placeholder={t(lang, "bookingPopup.placeholders.phone")}
+                          autoComplete="tel"
+                          aria-describedby="bk-phone-hint"
                           className="h-11 w-full rounded-xl border border-[#d6cec8] bg-white px-3.5 text-sm text-[#1b3d2e] outline-none focus:border-[#1b3d2e]"
                         />
+                        <p id="bk-phone-hint" className="mt-1 text-xs text-[#6b625a]">
+                          {t(lang, "bookingPopup.phoneHint")}
+                        </p>
                         {fieldErrors.phone && (
                           <p className="mt-1 text-xs text-red-600">{fieldErrors.phone}</p>
                         )}

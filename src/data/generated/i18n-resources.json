@@ -84,7 +84,7 @@
       "bookingPopup": {
         "steps": {
           "treatments": "Dịch vụ",
-          "schedule": "Cơ sở, ngày & giờ",
+          "schedule": "Ngày & giờ",
           "details": "Thông tin của bạn",
           "edit": "Sửa"
         },
@@ -96,7 +96,7 @@
           "empty": "Chưa chọn dịch vụ nào.",
           "tipNote": "Đã gồm tip · thanh toán tại spa",
           "needService": "Chọn dịch vụ để tiếp tục",
-          "needSchedule": "Chọn cơ sở, ngày và giờ",
+          "needSchedule": "Chọn ngày và giờ",
           "needDetails": "Điền tên và số điện thoại"
         },
         "title": "Đặt lịch tại Spa",
@@ -211,7 +211,8 @@
           "otpInvalid": "Mã xác minh không đúng hoặc đã hết hạn. Vui lòng thử lại.",
           "duplicate": "Yêu cầu đặt lịch này đã được gửi. Vui lòng không gửi lại.",
           "submitFail": "Không thể gửi đặt lịch, vui lòng hỗ trợ."
-        }
+        },
+        "phoneHint": "Nhập số Việt Nam hoặc số quốc tế kèm mã quốc gia của bạn."
       },
       "admin": {
         "loginTitle": "Đăng nhập trang quản trị viên",
@@ -438,7 +439,7 @@
       "bookingPopup": {
         "steps": {
           "treatments": "Treatments",
-          "schedule": "Location, date & time",
+          "schedule": "Date & time",
           "details": "Your details",
           "edit": "Edit"
         },
@@ -450,7 +451,7 @@
           "empty": "No treatments yet.",
           "tipNote": "Tip included · pay at the spa",
           "needService": "Choose a treatment to continue",
-          "needSchedule": "Choose a branch, date and time",
+          "needSchedule": "Choose a date and time",
           "needDetails": "Add your name and phone number"
         },
         "title": "Comprehensive Spa Reservation",
@@ -565,7 +566,8 @@
           "otpInvalid": "The verification code is invalid or expired. Please try again.",
           "duplicate": "This booking request was already submitted. Please do not resend it.",
           "submitFail": "Unable to submit booking. Please try again."
-        }
+        },
+        "phoneHint": "Enter a local number or an international number with your country code."
       },
       "admin": {
         "loginTitle": "Admin login",
@@ -792,7 +794,7 @@
       "bookingPopup": {
         "steps": {
           "treatments": "시술",
-          "schedule": "지점, 날짜 및 시간",
+          "schedule": "날짜 및 시간",
           "details": "고객 정보",
           "edit": "수정"
         },
@@ -804,7 +806,7 @@
           "empty": "선택한 시술이 없습니다.",
           "tipNote": "팁 포함 · 현장 결제",
           "needService": "시술을 선택해 주세요",
-          "needSchedule": "지점, 날짜, 시간을 선택해 주세요",
+          "needSchedule": "날짜와 시간을 선택하세요",
           "needDetails": "성함과 전화번호를 입력해 주세요"
         },
         "title": "스파 예약",
@@ -919,7 +921,8 @@
           "otpInvalid": "인증 코드가 올바르지 않거나 만료되었습니다. 다시 시도해 주세요.",
           "duplicate": "이미 접수된 예약입니다. 다시 제출하지 말아 주세요.",
           "submitFail": "예약을 제출하지 못했습니다. 다시 시도해 주세요."
-        }
+        },
+        "phoneHint": "현지 전화번호 또는 국가 코드를 포함한 국제 전화번호를 입력하세요."
       },
       "admin": {
         "loginTitle": "Admin login",
@@ -1146,7 +1149,7 @@
       "bookingPopup": {
         "steps": {
           "treatments": "施術",
-          "schedule": "店舗・日付・時間",
+          "schedule": "日付と時間",
           "details": "お客様情報",
           "edit": "変更"
         },
@@ -1158,7 +1161,7 @@
           "empty": "施術が選択されていません。",
           "tipNote": "チップ込み · 店舗でお支払い",
           "needService": "施術をお選びください",
-          "needSchedule": "店舗・日付・時間をお選びください",
+          "needSchedule": "日付と時間を選択してください",
           "needDetails": "お名前と電話番号をご入力ください"
         },
         "title": "スパのご予約",
@@ -1273,7 +1276,8 @@
           "otpInvalid": "認証コードが無効か期限切れです。再度お試しください。",
           "duplicate": "この予約リクエストは送信済みです。重複して送信しないでください。",
           "submitFail": "予約を送信できませんでした。再度お試しください。"
-        }
+        },
+        "phoneHint": "国内の電話番号、または国番号付きの国際電話番号を入力してください。"
       },
       "admin": {
         "loginTitle": "管理者ログイン",
@@ -1500,7 +1504,7 @@
       "bookingPopup": {
         "steps": {
           "treatments": "Процедуры",
-          "schedule": "Филиал, дата и время",
+          "schedule": "Дата и время",
           "details": "Ваши данные",
           "edit": "Изменить"
         },
@@ -1512,7 +1516,7 @@
           "empty": "Процедуры пока не выбраны.",
           "tipNote": "Чаевые включены · оплата в спа",
           "needService": "Выберите процедуру, чтобы продолжить",
-          "needSchedule": "Выберите филиал, дату и время",
+          "needSchedule": "Выберите дату и время",
           "needDetails": "Укажите имя и номер телефона"
         },
         "title": "Запись в спа",
@@ -1627,7 +1631,8 @@
           "otpInvalid": "Код неверен или срок его действия истёк. Попробуйте ещё раз.",
           "duplicate": "Эта заявка уже отправлена. Не отправляйте её повторно.",
           "submitFail": "Не удалось отправить запись. Попробуйте ещё раз."
-        }
+        },
+        "phoneHint": "Введите местный номер или международный номер с кодом вашей страны."
       },
       "admin": {
         "loginTitle": "Вход администратора",
@@ -1854,7 +1859,7 @@
       "bookingPopup": {
         "steps": {
           "treatments": "療程",
-          "schedule": "分店、日期與時間",
+          "schedule": "日期與時間",
           "details": "您的資料",
           "edit": "修改"
         },
@@ -1866,7 +1871,7 @@
           "empty": "尚未選擇療程。",
           "tipNote": "已含小費 · 到店付款",
           "needService": "請先選擇療程",
-          "needSchedule": "請選擇分店、日期與時間",
+          "needSchedule": "請選擇日期和時間",
           "needDetails": "請填寫姓名與電話"
         },
         "title": "預約 Spa 療程",
@@ -1981,7 +1986,8 @@
           "otpInvalid": "驗證碼錯誤或已逾期，請重新輸入。",
           "duplicate": "此預約需求已送出，請勿重複提交。",
           "submitFail": "無法送出預約，請稍後再試。"
-        }
+        },
+        "phoneHint": "請輸入本地電話號碼，或包含您國家代碼的國際電話號碼。"
       },
       "admin": {
         "loginTitle": "管理員登入",
