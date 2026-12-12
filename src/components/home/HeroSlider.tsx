@@ -3,13 +3,12 @@
 import React, { useEffect, useRef, useState } from "react";
 import { BookingTriggerButton } from "@/components/booking/BookingTriggerButton";
 import { Icon } from "@/components/ui/Icon";
-import { getHeroSlides, MOBILE_HERO_IMAGES } from "@/data/home-content";
+import { getHeroSlides } from "@/data/home-content";
 import { viEn } from "@/lib/i18n";
 import type { LangCode } from "@/types/spa";
 
 export function HeroSlider({ lang }: { lang: LangCode }) {
   const slides = getHeroSlides(lang);
-  const mobileImages = MOBILE_HERO_IMAGES;
   const uspItems = [
     viEn(lang, "274 Đường 2 Tháng 9, Đà Nẵng", "274 2 Thang 9 Street, Da Nang"),
     viEn(lang, "Mở cửa mỗi ngày", "Open daily"),
@@ -23,15 +22,15 @@ export function HeroSlider({ lang }: { lang: LangCode }) {
   useEffect(() => {
     const id = window.setInterval(() => {
       setDesktopIdx((i) => (i + 1) % slides.length);
-      setMobileIdx((i) => (i + 1) % mobileImages.length);
+      setMobileIdx((i) => (i + 1) % slides.length);
     }, 5000);
     return () => window.clearInterval(id);
-  }, [slides.length, mobileImages.length]);
+  }, [slides.length]);
 
   const stepDesktop = (delta: number) =>
     setDesktopIdx((i) => (i + delta + slides.length) % slides.length);
   const stepMobile = (delta: number) =>
-    setMobileIdx((i) => (i + delta + mobileImages.length) % mobileImages.length);
+    setMobileIdx((i) => (i + delta + slides.length) % slides.length);
 
   return (
     <>
@@ -148,23 +147,50 @@ export function HeroSlider({ lang }: { lang: LangCode }) {
           stepMobile(end < start ? 1 : -1);
         }}
       >
-        {mobileImages.map((src, idx) => (
+        {slides.map((slide, idx) => (
           <div
-            key={src}
+            key={slide.imageUrl}
             className={`slide${idx === mobileIdx ? " is-on" : ""}`}
             role="group"
             aria-roledescription="slide"
-            aria-label={`${idx + 1} / ${mobileImages.length}`}
+            aria-label={`${idx + 1} / ${slides.length}`}
             aria-hidden={idx !== mobileIdx}
           >
             <img
-              src={src}
-              alt={idx === mobileIdx ? slides[desktopIdx]?.heading || "Danama Spa Da Nang" : ""}
-              width={1024}
-              height={1782}
+              src={slide.imageUrl}
+              alt={slide.heading}
+              width={1920}
+              height={1280}
               loading={idx === mobileIdx ? "eager" : "lazy"}
               decoding="async"
             />
+              <div className="slide-in">
+                <div className="slide-text">
+                  <p className="slide-kicker">
+                    {slide.kicker ||
+                      viEn(lang, "Danama Spa & Massage Đà Nẵng", "Danama Spa & Massage Da Nang")}
+                  </p>
+                  <h2 className="slide-h">{slide.heading}</h2>
+                  <p>{slide.subheading}</p>
+                  <div className="slide-cta">
+                    <BookingTriggerButton className="btn btn-orange">
+                      <Icon name="calendar" />
+                      {viEn(lang, "Đặt lịch ngay", "Book now")}
+                    </BookingTriggerButton>
+                    <a className="btn btn-ghost" href="#dich-vu">
+                      {viEn(lang, "Xem dịch vụ", "Explore treatments")}
+                    </a>
+                  </div>
+                  <ul className="slide-usp">
+                    {uspItems.map((text, uIdx) => (
+                      <li key={text}>
+                        <Icon name={(["pin", "clock", "calendar"] as const)[uIdx]} />
+                        {text}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
           </div>
         ))}
 
@@ -189,9 +215,9 @@ export function HeroSlider({ lang }: { lang: LangCode }) {
           role="group"
           aria-label={viEn(lang, "Chọn banner", "Choose banner slide")}
         >
-          {mobileImages.map((src, idx) => (
+          {slides.map((slide, idx) => (
             <button
-              key={`${src}-dot`}
+              key={`${slide.imageUrl}-dot`}
               type="button"
               aria-label={`Slide ${idx + 1}`}
               aria-current={mobileIdx === idx ? "true" : undefined}
