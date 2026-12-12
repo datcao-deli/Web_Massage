@@ -310,9 +310,9 @@ body:has(.pd-home) .pd-reference-topbar {
 .pd-page.pd-about-page .ab-hero-copy > p {
   color: rgba(244, 241, 237, 0.86) !important;
 }
-.pd-home .sec-dark .why h3,
-.pd-page .sec-dark .why h3 {
-  color: #f4f1ed;
+.pd-home .sec-dark :is(h1, h2, h3, h4),
+.pd-page .sec-dark :is(h1, h2, h3, h4) {
+  color: #f4f1ed !important;
 }
 .pd-home .sec-dark .why p,
 .pd-page .sec-dark .why p {
