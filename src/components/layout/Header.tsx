@@ -148,7 +148,7 @@ export function Header({ lang }: { lang: LangCode }) {
     <header
       className={cn(
         mobileMenuOpen ? "z-[220]" : "z-[70]",
-        "sticky top-0 pointer-events-none pt-[calc(env(safe-area-inset-top)+12px)] transition-all duration-300 md:py-0 md:pt-0",
+        "sticky top-0 bg-[#1b3d2e] md:bg-transparent pointer-events-none pt-[calc(env(safe-area-inset-top)+12px)] transition-all duration-300 md:py-0 md:pt-0",
         isHome ? "md:-mb-[126px]" : "pb-2.5 md:pb-3"
       )}
     >
