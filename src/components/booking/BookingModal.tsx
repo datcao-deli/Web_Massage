@@ -222,7 +222,16 @@ export function BookingModal({
     ? t(lang, "bookingPopup.summary.needSchedule")
     : !hasDetails
     ? t(lang, "bookingPopup.summary.needDetails")
-    : bookingError;
+    : "";
+
+  const clearContactError = (field: string) => {
+    setFieldErrors((previous) => {
+      const next = { ...previous };
+      delete next[field];
+      return next;
+    });
+    setBookingError("");
+  };
 
   const pickOption = (svc: ServiceItem, optionId: number) => {
     const opt = svc.priceOptions.find((o) => o.id === optionId) ?? svc.priceOptions[0];
@@ -845,7 +854,10 @@ export function BookingModal({
                           type="text"
                           data-testid="booking-input-fullname"
                           value={fullName}
-                          onChange={(e) => setFullName(e.target.value)}
+                          onChange={(e) => {
+                            setFullName(e.target.value);
+                            clearContactError("fullName");
+                          }}
                           placeholder={t(lang, "bookingPopup.placeholders.fullName")}
                           className="h-11 w-full rounded-xl border border-[#d6cec8] bg-white px-3.5 text-sm text-[#1b3d2e] outline-none focus:border-[#1b3d2e]"
                         />
@@ -863,7 +875,10 @@ export function BookingModal({
                           type="tel"
                           data-testid="booking-input-phone"
                           value={phone}
-                          onChange={(e) => setPhone(e.target.value)}
+                          onChange={(e) => {
+                            setPhone(e.target.value);
+                            clearContactError("phone");
+                          }}
                           placeholder="+84 912 345 678"
                           className="h-11 w-full rounded-xl border border-[#d6cec8] bg-white px-3.5 text-sm text-[#1b3d2e] outline-none focus:border-[#1b3d2e]"
                         />
@@ -885,7 +900,10 @@ export function BookingModal({
                         type="email"
                         data-testid="booking-input-email"
                         value={email}
-                        onChange={(e) => setEmail(e.target.value)}
+                        onChange={(e) => {
+                            setEmail(e.target.value);
+                            clearContactError("email");
+                          }}
                         placeholder="you@example.com"
                         className="h-11 w-full rounded-xl border border-[#d6cec8] bg-white px-3.5 text-sm text-[#1b3d2e] outline-none focus:border-[#1b3d2e]"
                       />
@@ -1024,8 +1042,8 @@ export function BookingModal({
                     {t(lang, "bookingPopup.bookNow")} →
                   </button>
 
-                  {blockingReason && (
-                    <p className="mt-2.5 text-center text-xs text-[#84615e]">{blockingReason}</p>
+                  {(blockingReason || bookingError) && (
+                    <p className="mt-2.5 text-center text-xs text-[#84615e]">{blockingReason || bookingError}</p>
                   )}
                 </div>
               </aside>
