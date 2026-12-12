@@ -12,6 +12,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/",
+        destination: "/vi",
+        permanent: true,
+      },
+      {
         source: "/vn",
         destination: "/vi",
         permanent: true,
@@ -34,11 +39,6 @@ const nextConfig: NextConfig = {
         {
           source: "/kr/:path*",
           destination: "/ko/:path*",
-        },
-        // Unprefixed English root -> internal "/en"
-        {
-          source: "/",
-          destination: "/en",
         },
         // Unprefixed English single-segment paths ("/dich-vu", "/bamboo-massage", etc.)
         {

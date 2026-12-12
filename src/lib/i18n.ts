@@ -3,7 +3,7 @@ import phrasebookRaw from "@/data/generated/phrasebook.json";
 import type { LangCode } from "@/types/spa";
 
 export const SUPPORTED_LANGS: readonly LangCode[] = ["vi", "en", "ko", "zh", "ja", "ru"] as const;
-export const DEFAULT_LANG: LangCode = "en";
+export const DEFAULT_LANG: LangCode = "vi";
 
 export const LANG_LABELS: Record<LangCode, string> = {
   vi: "Tiếng Việt",
@@ -50,12 +50,12 @@ export function resolveLang(input?: string | null): LangCode {
 
 /**
  * Matches danamaspa.vn canonical URL structure:
- * - en -> unprefixed ("/", "/dich-vu", "/bamboo-massage")
+ * - en -> "/en" prefix; legacy unprefixed content URLs remain supported.
  * - ko -> "/kr" prefix ("/kr", "/kr/dich-vu")
  * - vi/zh/ja/ru -> "/vi", "/zh", "/ja", "/ru"
  */
 export function getLangPrefix(lang: LangCode): string {
-  if (lang === "en") return "";
+  if (lang === "en") return "/en";
   if (lang === "ko") return "/kr";
   return `/${lang}`;
 }
@@ -76,7 +76,7 @@ export function stripLangPrefix(pathname: string): { lang: LangCode; rest: strin
   if (matched) {
     return { lang: matched, rest: segments.slice(1).join("/") };
   }
-  return { lang: "en", rest: segments.join("/") };
+  return { lang: segments.length ? "en" : DEFAULT_LANG, rest: segments.join("/") };
 }
 
 type NestedDict = Record<string, unknown>;
