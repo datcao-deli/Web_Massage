@@ -151,7 +151,7 @@ export function ServicesPageView({ lang }: { lang: LangCode }) {
                 const chosen = getSelectedOption(svc);
                 return (
                   <article key={svc.id} id={svc.key} className="card svc-card">
-                    <Link href={svc.detailLink} className="card-img block aspect-[4/3] overflow-hidden bg-[#e8e3de]">
+                    <Link href={svc.detailLink} className="card-img block aspect-[4/3] overflow-hidden bg-[var(--dn-linen)]">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={svc.imageUrl}
@@ -162,14 +162,14 @@ export function ServicesPageView({ lang }: { lang: LangCode }) {
                     </Link>
 
                     <div className="card-b flex flex-1 flex-col p-5">
-                      <span className="sc-cat text-xs font-semibold uppercase tracking-[0.14em] text-[#976b68]">
+                      <span className="sc-cat text-xs font-semibold uppercase tracking-[0.14em] text-[color:var(--dn-clay-600)]">
                         {getServiceCategoryBucket(svc)}
                       </span>
                       <h3 className="mt-1">
                         <Link href={svc.detailLink}>{svc.name}</Link>
                       </h3>
                       {svc.description && (
-                        <p className="card-desc mb-4 line-clamp-2 text-sm text-[#6b625a]">
+                        <p className="card-desc mb-4 line-clamp-2 text-sm text-[color:var(--dn-umber)]">
                           {svc.description}
                         </p>
                       )}
@@ -192,8 +192,8 @@ export function ServicesPageView({ lang }: { lang: LangCode }) {
                                   }
                                   className={`dur rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
                                     isSelected
-                                      ? "border-[#1b3d2e] bg-[#1b3d2e] text-[#f4f1ed]"
-                                      : "border-[#d6cec8] bg-[#faf8f5] text-[#1b3d2e] hover:border-[#976b68]"
+                                      ? "border-[var(--dn-cocoa-950)] bg-[var(--dn-cocoa-950)] text-[color:var(--dn-ivory)]"
+                                      : "border-[var(--dn-stone)] bg-[var(--dn-paper)] text-[color:var(--dn-cocoa-950)] hover:border-[var(--dn-clay-600)]"
                                   }`}
                                 >
                                   {formatDurationShort(opt.durationMinutes, opt.code)} ·{" "}
@@ -205,7 +205,7 @@ export function ServicesPageView({ lang }: { lang: LangCode }) {
                         </div>
                       )}
 
-                      <div className="sc-cta mt-4 flex items-center justify-between gap-2 pt-3 border-t border-[#d6cec8]">
+                      <div className="sc-cta mt-4 flex items-center justify-between gap-2 pt-3 border-t border-[var(--dn-stone)]">
                         <BookingTriggerButton
                           className="btn btn-orange btn-sm sc-book"
                           serviceId={svc.id}
@@ -218,7 +218,7 @@ export function ServicesPageView({ lang }: { lang: LangCode }) {
                         </BookingTriggerButton>
                         <Link
                           href={svc.detailLink}
-                          className="sc-more inline-flex items-center gap-1 text-sm font-semibold text-[#2f5e49] hover:text-[#976b68]"
+                          className="sc-more inline-flex items-center gap-1 text-sm font-semibold text-[color:var(--dn-cocoa-800)] hover:text-[color:var(--dn-clay-600)]"
                         >
                           <span>{viEn(lang, "Chi tiết", "Details")}</span>
                           <Icon name="arrowRight" />
@@ -249,16 +249,16 @@ export function ServicesPageView({ lang }: { lang: LangCode }) {
                 <Link
                   key={idx}
                   href={item.href}
-                  className="sv-help-i flex flex-col rounded-2xl border border-[#d6cec8] bg-[#faf8f5] p-5 transition hover:-translate-y-1 hover:border-[#976b68]"
+                  className="sv-help-i flex flex-col rounded-2xl border border-[var(--dn-stone)] bg-[var(--dn-paper)] p-5 transition hover:-translate-y-1 hover:border-[var(--dn-clay-600)]"
                 >
-                  <span className="sv-help-ic mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#e8e3de] text-[#1b3d2e]">
+                  <span className="sv-help-ic mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-[var(--dn-linen)] text-[color:var(--dn-cocoa-950)]">
                     <Icon name={item.icon} />
                   </span>
                   <div className="sv-help-copy flex-1">
-                    <h3 className="text-xl font-semibold text-[#1b3d2e]">{item.title}</h3>
-                    <p className="mt-1.5 text-sm text-[#6b625a]">{item.desc}</p>
+                    <h3 className="text-xl font-semibold text-[color:var(--dn-cocoa-950)]">{item.title}</h3>
+                    <p className="mt-1.5 text-sm text-[color:var(--dn-umber)]">{item.desc}</p>
                   </div>
-                  <span className="sv-help-price mt-3 text-sm font-bold text-[#976b68]">
+                  <span className="sv-help-price mt-3 text-sm font-bold text-[color:var(--dn-clay-600)]">
                     {viEn(lang, "Từ", "From")} {item.price} →
                   </span>
                 </Link>

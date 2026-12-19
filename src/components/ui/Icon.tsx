@@ -135,14 +135,14 @@ export function ChannelBadgeIcon({
         <svg width={size} height={size} viewBox="0 0 44 44" aria-hidden="true">
           <defs>
             <linearGradient id="pd-phone" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#234D3A" />
-              <stop offset="100%" stopColor="#1B3D2E" />
+              <stop offset="0%" stopColor="var(--dn-cocoa-900)" />
+              <stop offset="100%" stopColor="var(--dn-cocoa-950)" />
             </linearGradient>
           </defs>
-          <circle cx="22" cy="22" r="21" fill="url(#pd-phone)" stroke="#D7C2C0" strokeWidth="1.4" />
+          <circle cx="22" cy="22" r="21" fill="url(#pd-phone)" stroke="var(--dn-clay-200)" strokeWidth="1.4" />
           <path
             d="M15.4 13.5h3.2l1.6 4.1-2 1.3a9.2 9.2 0 0 0 4.9 4.9l1.3-2 4.1 1.6v3.2a1.7 1.7 0 0 1-1.8 1.7A13.2 13.2 0 0 1 13.7 15.3a1.7 1.7 0 0 1 1.7-1.8Z"
-            fill="#D7C2C0"
+            fill="var(--dn-clay-200)"
           />
         </svg>
       );

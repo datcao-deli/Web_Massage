@@ -31,7 +31,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="vi" suppressHydrationWarning>
-      <body suppressHydrationWarning className="min-h-screen bg-[#f4f1ed] text-[#1b3d2e] antialiased">
+      <body suppressHydrationWarning className="min-h-screen bg-[var(--dn-ivory)] text-[color:var(--dn-cocoa-950)] antialiased">
         {children}
       </body>
     </html>

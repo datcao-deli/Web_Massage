@@ -8,10 +8,10 @@ import { buildPublicHref, t } from "@/lib/i18n";
 import type { LangCode, PostItem, ServiceItem } from "@/types/spa";
 
 const ACCENTS = [
-  "from-[#2f5e49] via-[#234d3a] to-[#1b3d2e]",
-  "from-[#aa837f] via-[#976b68] to-[#84615e]",
-  "from-[#658170] via-[#486b59] to-[#1b3d2e]",
-  "from-[#b59472] via-[#aa837f] to-[#234d3a]",
+  "from-[var(--dn-cocoa-800)] via-[var(--dn-cocoa-900)] to-[var(--dn-cocoa-950)]",
+  "from-[var(--dn-clay-500)] via-[var(--dn-clay-600)] to-[var(--dn-clay-700)]",
+  "from-[var(--dn-cocoa-500)] via-[var(--dn-cocoa-600)] to-[var(--dn-cocoa-950)]",
+  "from-[var(--dn-sand)] via-[var(--dn-clay-500)] to-[var(--dn-cocoa-900)]",
 ];
 
 interface SearchResultCard {
@@ -199,13 +199,13 @@ export function SearchDialog({ open, onOpenChange, lang }: SearchDialogProps) {
         if (e.target === e.currentTarget) onOpenChange(false);
       }}
     >
-      <div className="relative w-[min(96vw,980px)] overflow-hidden rounded-[30px] border border-[#d7c2c0]/20 bg-[linear-gradient(180deg,rgba(27,61,46,0.98),rgba(19,45,34,0.97))] text-[#f4f1ed] shadow-[0_36px_120px_rgba(27,61,46,0.62)]">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(215,194,192,0.16),transparent_36%),radial-gradient(circle_at_bottom_right,rgba(170,131,127,0.14),transparent_30%)]" />
+      <div className="relative w-[min(96vw,980px)] overflow-hidden rounded-[30px] border border-[var(--dn-clay-200)]/20 bg-[linear-gradient(180deg,rgba(75,35,28,0.98),rgba(52,22,16,0.97))] text-[color:var(--dn-ivory)] shadow-[0_36px_120px_rgba(75,35,28,0.62)]">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(244,220,195,0.16),transparent_36%),radial-gradient(circle_at_bottom_right,rgba(151,77,64,0.14),transparent_30%)]" />
 
         <button
           type="button"
           onClick={() => onOpenChange(false)}
-          className="absolute right-4 top-4 z-10 flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-[#d7c2c0]/25 bg-[#234d3a]/60 text-[#d7c2c0] transition hover:border-[#d7c2c0] hover:text-white"
+          className="absolute right-4 top-4 z-10 flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-[var(--dn-clay-200)]/25 bg-[var(--dn-cocoa-900)]/60 text-[color:var(--dn-clay-200)] transition hover:border-[var(--dn-clay-200)] hover:text-white"
           aria-label="Close search"
         >
           <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2">
@@ -214,9 +214,9 @@ export function SearchDialog({ open, onOpenChange, lang }: SearchDialogProps) {
         </button>
 
         <div className="relative px-4 pb-4 pt-14 sm:px-6 sm:pb-6 sm:pt-16 md:px-9 md:pb-8">
-          <div className="rounded-[28px] border border-[#d7c2c0]/18 bg-[linear-gradient(180deg,rgba(21,49,37,0.98),rgba(27,61,46,0.94))] shadow-[0_22px_60px_rgba(0,0,0,0.28)]">
+          <div className="rounded-[28px] border border-[var(--dn-clay-200)]/18 bg-[linear-gradient(180deg,rgba(61,26,19,0.98),rgba(75,35,28,0.94))] shadow-[0_22px_60px_rgba(0,0,0,0.28)]">
             <div className="px-4 pb-4 pt-5 sm:px-6 sm:pb-5 sm:pt-6 md:px-9 md:pb-7 md:pt-8">
-              <div className="flex items-center gap-3 text-[#d7c2c0]">
+              <div className="flex items-center gap-3 text-[color:var(--dn-clay-200)]">
                 <svg
                   viewBox="0 0 24 24"
                   className="h-6 w-6 shrink-0 md:h-7 md:w-7"
@@ -240,7 +240,7 @@ export function SearchDialog({ open, onOpenChange, lang }: SearchDialogProps) {
                   aria-label={t(lang, "nav.search.title")}
                 />
               </div>
-              <div className="mt-1 h-px w-full bg-[linear-gradient(90deg,rgba(170,131,127,0.75),rgba(170,131,127,0.15))]" />
+              <div className="mt-1 h-px w-full bg-[linear-gradient(90deg,rgba(151,77,64,0.75),rgba(151,77,64,0.15))]" />
 
               <div className="mt-4 flex flex-col gap-2 text-[11px] uppercase tracking-[0.22em] text-white/40 sm:flex-row sm:items-center sm:justify-between">
                 <p>{searching ? t(lang, "nav.search.loading") : t(lang, "nav.search.minChars")}</p>
@@ -290,7 +290,7 @@ export function SearchDialog({ open, onOpenChange, lang }: SearchDialogProps) {
                               key={term}
                               type="button"
                               onClick={() => setQuery(term)}
-                              className="cursor-pointer rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-sm text-white/75 transition hover:border-[rgba(170,131,127,0.4)] hover:text-white"
+                              className="cursor-pointer rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-sm text-white/75 transition hover:border-[rgba(151,77,64,0.4)] hover:text-white"
                             >
                               #{term}
                             </button>
@@ -352,7 +352,7 @@ export function SearchDialog({ open, onOpenChange, lang }: SearchDialogProps) {
                           key={term}
                           type="button"
                           onClick={() => setQuery(term)}
-                          className="max-w-full cursor-pointer rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-sm text-white/75 transition hover:border-[rgba(170,131,127,0.4)] hover:text-white"
+                          className="max-w-full cursor-pointer rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-sm text-white/75 transition hover:border-[rgba(151,77,64,0.4)] hover:text-white"
                         >
                           <span className="block max-w-[220px] truncate">#{term}</span>
                         </button>
@@ -391,7 +391,7 @@ function ResultRow({
     <Link
       href={item.href}
       onClick={onSelect}
-      className="group flex items-center gap-3 rounded-[22px] border border-white/10 bg-white/[0.03] px-3 py-3 transition duration-300 hover:border-[rgba(170,131,127,0.4)] hover:bg-white/[0.06] sm:gap-4 sm:px-4"
+      className="group flex items-center gap-3 rounded-[22px] border border-white/10 bg-white/[0.03] px-3 py-3 transition duration-300 hover:border-[rgba(151,77,64,0.4)] hover:bg-white/[0.06] sm:gap-4 sm:px-4"
     >
       {item.imageUrl ? (
         <div className="h-16 w-16 shrink-0 overflow-hidden rounded-[18px] border border-white/10 bg-black/20 sm:h-[70px] sm:w-[70px]">

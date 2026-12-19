@@ -36,7 +36,7 @@ export function GallerySection({ lang }: { lang: LangCode }) {
               key={photo.src}
               type="button"
               onClick={() => setLightboxIdx(idx)}
-              className="group relative aspect-[4/3] cursor-pointer overflow-hidden rounded-[20px] border border-[#d6cec8] bg-[#1b3d2e] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#976b68]"
+              className="group relative aspect-[4/3] cursor-pointer overflow-hidden rounded-[20px] border border-[var(--dn-stone)] bg-[var(--dn-cocoa-950)] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dn-clay-600)]"
             >
               <img
                 src={photo.src}

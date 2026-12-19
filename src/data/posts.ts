@@ -33,7 +33,7 @@ export const READING_TRACKS: ReadingTrack[] = [
     descVi: "Những điều nên biết trước khi đến spa, chuẩn bị gì và chọn lực massage.",
     descEn: "Everything to know before your first Da Nang spa visit — etiquette, pressure, and tips.",
     query: "massage",
-    accent: "#aa837f",
+    accent: "var(--dn-clay-500)",
   },
   {
     icon: "leaf",
@@ -42,7 +42,7 @@ export const READING_TRACKS: ReadingTrack[] = [
     descVi: "So sánh massage tinh dầu, tre nóng, Thái, Shiatsu để chọn loại hợp cơ thể bạn.",
     descEn: "Compare Aroma, Warm Bamboo, Thai, and Shiatsu to match your recovery goals.",
     query: "body",
-    accent: "#1b3d2e",
+    accent: "var(--dn-cocoa-950)",
   },
   {
     icon: "moon",
@@ -51,7 +51,7 @@ export const READING_TRACKS: ReadingTrack[] = [
     descVi: "Phục hồi da cháy nắng Mỹ Khê, giãn cổ vai gáy và giảm mỏi chân nhanh.",
     descEn: "Soothe My Khe sunburn, release flight stiffness, and recharge tired legs.",
     query: "da",
-    accent: "#b59472",
+    accent: "var(--dn-sand)",
   },
   {
     icon: "calendar",
@@ -60,7 +60,7 @@ export const READING_TRACKS: ReadingTrack[] = [
     descVi: "Giá niêm yết đã gồm tip, quy định xe đưa đón 5km và giữ hành lý miễn phí.",
     descEn: "Transparent tip-inclusive pricing, 5 km free pickup policy, and luggage storage.",
     query: "da-nang",
-    accent: "#2f5e49",
+    accent: "var(--dn-cocoa-800)",
   },
 ];
 

@@ -235,7 +235,7 @@ export function AboutPageView({ lang }: { lang: LangCode }) {
                   key={src}
                   type="button"
                   onClick={() => setLightboxIdx(idx)}
-                  className="group relative overflow-hidden rounded-2xl border border-[#d6cec8] bg-[#e8e3de] text-left"
+                  className="group relative overflow-hidden rounded-2xl border border-[var(--dn-stone)] bg-[var(--dn-linen)] text-left"
                   aria-label={`${viEn(lang, "Xem ảnh không gian", "View sanctuary photo")} ${idx + 1}`}
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}

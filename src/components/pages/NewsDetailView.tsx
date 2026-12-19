@@ -85,7 +85,7 @@ export function NewsDetailView({
             {post.categorySlug?.replace(/-/g, " ") || "DANAMA SPA JOURNAL"}
           </p>
           <h1 className="max-w-4xl">{post.translation.title}</h1>
-          <div className="mt-3 flex flex-wrap items-center gap-4 text-sm text-[#6b625a]">
+          <div className="mt-3 flex flex-wrap items-center gap-4 text-sm text-[color:var(--dn-umber)]">
             <time dateTime={post.publishedAt}>
               {formatDateDisplay(post.publishedAt, lang)}
             </time>
@@ -98,8 +98,8 @@ export function NewsDetailView({
               aria-pressed={liked}
               className={`ml-auto inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
                 liked
-                  ? "border-[#1b3d2e] bg-[#1b3d2e] text-[#f4f1ed]"
-                  : "border-[#d6cec8] bg-[#faf8f5] text-[#1b3d2e] hover:border-[#976b68]"
+                  ? "border-[var(--dn-cocoa-950)] bg-[var(--dn-cocoa-950)] text-[color:var(--dn-ivory)]"
+                  : "border-[var(--dn-stone)] bg-[var(--dn-paper)] text-[color:var(--dn-cocoa-950)] hover:border-[var(--dn-clay-600)]"
               }`}
             >
               <Icon name="star" className="h-4 w-4" />
@@ -117,7 +117,7 @@ export function NewsDetailView({
       <div className="flow">
         <section className="sec">
           <div className="wrap max-w-4xl">
-            <article className="rounded-3xl border border-[#d6cec8] bg-[#faf8f5] p-6 sm:p-10 shadow-sm">
+            <article className="rounded-3xl border border-[var(--dn-stone)] bg-[var(--dn-paper)] p-6 sm:p-10 shadow-sm">
               <div
                 className="pd-prose"
                 dangerouslySetInnerHTML={{
@@ -125,12 +125,12 @@ export function NewsDetailView({
                 }}
               />
 
-              <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-[#d6cec8] pt-6">
+              <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--dn-stone)] pt-6">
                 <div>
-                  <p className="font-serif text-xl font-semibold text-[#1b3d2e]">
+                  <p className="font-serif text-xl font-semibold text-[color:var(--dn-cocoa-950)]">
                     {viEn(lang, "Trải nghiệm ngay tại Danama Spa Đà Nẵng", "Experience It at Danama Spa Da Nang")}
                   </p>
-                  <p className="text-sm text-[#6b625a]">
+                  <p className="text-sm text-[color:var(--dn-umber)]">
                     {viEn(
                       lang,
                       "274 Đường 2 Tháng 9, Đà Nẵng · Giá đã gồm tip · Mở cửa 9:00 – 23:45",
@@ -159,7 +159,7 @@ export function NewsDetailView({
                   <article key={item.id} className="nb-card">
                     <Link
                       href={buildPublicHref(lang, `tin-tuc/${item.translation.slug}`)}
-                      className="nb-img block aspect-[16/10] overflow-hidden bg-[#e8e3de]"
+                      className="nb-img block aspect-[16/10] overflow-hidden bg-[var(--dn-linen)]"
                     >
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img

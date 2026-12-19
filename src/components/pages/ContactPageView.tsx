@@ -67,36 +67,36 @@ export function ContactPageView({ lang }: { lang: LangCode }) {
                   />
                 </div>
                 <div className="ct-br-b">
-                  <span className="branch-no inline-block rounded-full bg-[#e8e3de] px-3 py-1 text-xs font-bold tracking-wider text-[#2f5e49]">
+                  <span className="branch-no inline-block rounded-full bg-[var(--dn-linen)] px-3 py-1 text-xs font-bold tracking-wider text-[color:var(--dn-cocoa-800)]">
                     {branch.branchLabel}
                   </span>
-                  <h2 className="mt-2 font-serif text-2xl font-semibold text-[#1b3d2e]">
+                  <h2 className="mt-2 font-serif text-2xl font-semibold text-[color:var(--dn-cocoa-950)]">
                     {branch.title}
                   </h2>
-                  <ul className="mt-3 space-y-2 text-sm text-[#6b625a]">
+                  <ul className="mt-3 space-y-2 text-sm text-[color:var(--dn-umber)]">
                     <li className="flex items-start gap-2.5">
-                      <Icon name="pin" className="mt-0.5 text-[#976b68]" />
+                      <Icon name="pin" className="mt-0.5 text-[color:var(--dn-clay-600)]" />
                       <span>{branch.address}</span>
                     </li>
                     <li className="flex items-start gap-2.5">
-                      <Icon name="clock" className="mt-0.5 text-[#976b68]" />
+                      <Icon name="clock" className="mt-0.5 text-[color:var(--dn-clay-600)]" />
                       <span>{branch.hours}</span>
                     </li>
                     <li className="flex items-start gap-2.5">
-                      <Icon name="phone" className="mt-0.5 text-[#976b68]" />
-                      <a href={branch.telHref} className="font-semibold text-[#1b3d2e] hover:text-[#976b68]">
+                      <Icon name="phone" className="mt-0.5 text-[color:var(--dn-clay-600)]" />
+                      <a href={branch.telHref} className="font-semibold text-[color:var(--dn-cocoa-950)] hover:text-[color:var(--dn-clay-600)]">
                         {branch.hotline}
                       </a>
                     </li>
                     <li className="flex items-start gap-2.5">
-                      <Icon name="star" className="mt-0.5 text-[#976b68]" />
+                      <Icon name="star" className="mt-0.5 text-[color:var(--dn-clay-600)]" />
                       <span>
                         <strong>{branch.ratingText}★</strong> ({branch.reviewCountText})
                       </span>
                     </li>
                   </ul>
 
-                  <div className="branch-cta mt-5 flex flex-wrap gap-2.5 pt-4 border-t border-[#d6cec8]">
+                  <div className="branch-cta mt-5 flex flex-wrap gap-2.5 pt-4 border-t border-[var(--dn-stone)]">
                     <BookingTriggerButton className="btn btn-orange btn-sm">
                       <Icon name="calendar" />
                       <span>{viEn(lang, "Đặt lịch cơ sở này", "Book This Branch")}</span>
@@ -141,12 +141,12 @@ export function ContactPageView({ lang }: { lang: LangCode }) {
                     href={ch.href}
                     target={isInternal || ch.href.startsWith("tel:") ? undefined : "_blank"}
                     rel={isInternal || ch.href.startsWith("tel:") ? undefined : "noopener noreferrer"}
-                    className="ct-ch-i flex items-center gap-4 rounded-2xl border border-[#d6cec8] bg-[#faf8f5] p-4 transition hover:-translate-y-0.5 hover:border-[#976b68] hover:shadow-md"
+                    className="ct-ch-i flex items-center gap-4 rounded-2xl border border-[var(--dn-stone)] bg-[var(--dn-paper)] p-4 transition hover:-translate-y-0.5 hover:border-[var(--dn-clay-600)] hover:shadow-md"
                   >
                     <ChannelBadgeIcon channel={ch.key} size={46} />
                     <div className="min-w-0">
-                      <div className="font-semibold text-[#1b3d2e]">{ch.label}</div>
-                      <div className="truncate text-sm text-[#6b625a]">{ch.subtitle}</div>
+                      <div className="font-semibold text-[color:var(--dn-cocoa-950)]">{ch.label}</div>
+                      <div className="truncate text-sm text-[color:var(--dn-umber)]">{ch.subtitle}</div>
                     </div>
                   </a>
                 );
@@ -155,7 +155,7 @@ export function ContactPageView({ lang }: { lang: LangCode }) {
 
             {/* QR Codes Anchor */}
             <div id="qr-codes" className="mt-10 scroll-mt-32">
-              <h3 className="mb-4 text-center font-serif text-2xl font-semibold text-[#1b3d2e]">
+              <h3 className="mb-4 text-center font-serif text-2xl font-semibold text-[color:var(--dn-cocoa-950)]">
                 {viEn(lang, "Quét mã QR kết nối nhanh", "Scan QR Codes to Connect")}
               </h3>
               <div className="grid gap-4 sm:grid-cols-3">
@@ -167,16 +167,16 @@ export function ContactPageView({ lang }: { lang: LangCode }) {
                       href={qr.href}
                       target={isExternal ? "_blank" : undefined}
                       rel={isExternal ? "noopener noreferrer" : undefined}
-                      className="flex flex-col items-center rounded-2xl border border-[#d6cec8] bg-[#faf8f5] p-5 text-center transition hover:border-[#976b68]"
+                      className="flex flex-col items-center rounded-2xl border border-[var(--dn-stone)] bg-[var(--dn-paper)] p-5 text-center transition hover:border-[var(--dn-clay-600)]"
                     >
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={qr.imageUrl}
                         alt={qr.label}
                         loading="lazy"
-                        className="h-40 w-40 rounded-xl border border-[#d6cec8] object-contain bg-white p-1.5"
+                        className="h-40 w-40 rounded-xl border border-[var(--dn-stone)] object-contain bg-white p-1.5"
                       />
-                      <span className="mt-3 text-sm font-semibold text-[#1b3d2e]">
+                      <span className="mt-3 text-sm font-semibold text-[color:var(--dn-cocoa-950)]">
                         {qr.label}
                       </span>
                     </a>

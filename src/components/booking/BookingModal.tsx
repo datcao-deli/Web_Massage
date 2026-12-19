@@ -369,9 +369,9 @@ export function BookingModal({
         if (e.target === e.currentTarget) onOpenChange(false);
       }}
     >
-      <div className="pd-booking-modal flex h-[100dvh] max-h-[100dvh] w-screen flex-col overflow-hidden bg-[#f4f1ed] sm:h-[88vh] sm:max-h-[88vh] sm:w-[96vw] sm:max-w-[1160px] sm:rounded-[22px] sm:border sm:border-[#d6cec8] sm:shadow-[0_30px_84px_rgba(27,61,46,0.28)]">
+      <div className="pd-booking-modal flex h-[100dvh] max-h-[100dvh] w-screen flex-col overflow-hidden bg-[var(--dn-ivory)] sm:h-[88vh] sm:max-h-[88vh] sm:w-[96vw] sm:max-w-[1160px] sm:rounded-[22px] sm:border sm:border-[var(--dn-stone)] sm:shadow-[0_30px_84px_rgba(75,35,28,0.28)]">
         {/* Header */}
-        <div className="flex shrink-0 items-center justify-between gap-3 border-b border-[#d6cec8] bg-[#faf8f5] px-4 py-3 sm:px-6 sm:py-4">
+        <div className="flex shrink-0 items-center justify-between gap-3 border-b border-[var(--dn-stone)] bg-[var(--dn-paper)] px-4 py-3 sm:px-6 sm:py-4">
           <div className="flex min-w-0 items-center gap-3">
             <img
               src="/images/brand/logo-danama.png"
@@ -380,8 +380,8 @@ export function BookingModal({
               height={38}
               className="hidden h-8 w-auto shrink-0 object-contain sm:block"
             />
-            <span className="hidden h-5 w-px bg-[#d6cec8] sm:block" aria-hidden="true" />
-            <h2 className="truncate font-[family-name:var(--f-disp)] text-[24px] font-bold text-[#1b3d2e] sm:text-[28px]">
+            <span className="hidden h-5 w-px bg-[var(--dn-stone)] sm:block" aria-hidden="true" />
+            <h2 className="truncate font-[family-name:var(--f-disp)] text-[24px] font-bold text-[color:var(--dn-cocoa-950)] sm:text-[28px]">
               {t(lang, "bookingPopup.title")}
             </h2>
           </div>
@@ -389,7 +389,7 @@ export function BookingModal({
             type="button"
             onClick={() => onOpenChange(false)}
             aria-label={t(lang, "bookingPopup.success.close")}
-            className="inline-flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border border-[#d6cec8] bg-[#faf8f5] text-[#2f5e49] transition hover:bg-[#e8e3de]"
+            className="inline-flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border border-[var(--dn-stone)] bg-[var(--dn-paper)] text-[color:var(--dn-cocoa-800)] transition hover:bg-[var(--dn-linen)]"
           >
             <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M18 6 6 18M6 6l12 12" />
@@ -400,7 +400,7 @@ export function BookingModal({
         {/* Body */}
         {submitStage === "processing" || submitStage === "success" ? (
           <div className="flex flex-1 flex-col items-center justify-center px-6 py-12 text-center">
-            <div className="mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-[linear-gradient(135deg,#aa837f,#84615e)] text-[#f4f1ed] font-bold shadow-lg">
+            <div className="mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-[linear-gradient(135deg,var(--dn-clay-500),var(--dn-clay-700))] text-[color:var(--dn-ivory)] font-bold shadow-lg">
               {submitStage === "success" ? (
                 <svg viewBox="0 0 24 24" className="h-8 w-8" fill="none" stroke="currentColor" strokeWidth="2.5">
                   <path d="M5 13l4 4L19 7" />
@@ -412,31 +412,31 @@ export function BookingModal({
                 </svg>
               )}
             </div>
-            <h3 className="font-[family-name:var(--f-disp)] text-3xl font-bold text-[#1b3d2e]">
+            <h3 className="font-[family-name:var(--f-disp)] text-3xl font-bold text-[color:var(--dn-cocoa-950)]">
               {submitStage === "success"
                 ? t(lang, "bookingPopup.success.title")
                 : t(lang, "bookingPopup.processing.title")}
             </h3>
-            <p className="mt-2 max-w-md text-sm text-[#6b625a]">
+            <p className="mt-2 max-w-md text-sm text-[color:var(--dn-umber)]">
               {submitStage === "success"
                 ? t(lang, "bookingPopup.success.description")
                 : t(lang, "bookingPopup.processing.description")}
             </p>
             {submitStage === "success" && bookingCode && (
-              <div className="mt-5 rounded-2xl border border-[#d6cec8] bg-[#faf8f5] px-6 py-3">
-                <p className="text-xs uppercase tracking-[0.18em] text-[#8d857e]">Booking Code</p>
-                <p className="mt-1 font-mono text-xl font-bold text-[#976b68]">{bookingCode}</p>
+              <div className="mt-5 rounded-2xl border border-[var(--dn-stone)] bg-[var(--dn-paper)] px-6 py-3">
+                <p className="text-xs uppercase tracking-[0.18em] text-[color:var(--dn-muted)]">Booking Code</p>
+                <p className="mt-1 font-mono text-xl font-bold text-[color:var(--dn-clay-600)]">{bookingCode}</p>
               </div>
             )}
             {submitStage === "processing" ? (
               <div className="mt-6 w-full max-w-xs">
-                <div className="h-2 overflow-hidden rounded-full bg-[#d6cec8]">
+                <div className="h-2 overflow-hidden rounded-full bg-[var(--dn-stone)]">
                   <div
-                    className="h-full bg-[linear-gradient(90deg,#1b3d2e,#658170,#c9aea9)] transition-all duration-200"
+                    className="h-full bg-[linear-gradient(90deg,var(--dn-cocoa-950),var(--dn-cocoa-500),var(--dn-clay-300))] transition-all duration-200"
                     style={{ width: `${submitProgress}%` }}
                   />
                 </div>
-                <p className="mt-2 text-xs font-semibold text-[#84615e]">
+                <p className="mt-2 text-xs font-semibold text-[color:var(--dn-clay-700)]">
                   {Math.round(submitProgress)}%
                 </p>
               </div>
@@ -444,7 +444,7 @@ export function BookingModal({
               <button
                 type="button"
                 onClick={() => onOpenChange(false)}
-                className="mt-7 cursor-pointer rounded-full bg-[linear-gradient(135deg,#aa837f,#84615e)] px-8 py-3 text-sm font-semibold text-[#f4f1ed] font-bold shadow-md transition hover:brightness-105"
+                className="mt-7 cursor-pointer rounded-full bg-[linear-gradient(135deg,var(--dn-clay-500),var(--dn-clay-700))] px-8 py-3 text-sm font-semibold text-[color:var(--dn-ivory)] font-bold shadow-md transition hover:brightness-105"
               >
                 {t(lang, "bookingPopup.success.close")}
               </button>
@@ -468,7 +468,7 @@ export function BookingModal({
                 >
                   {rows.length > 0 && (
                     <div className="mb-4">
-                      <p className="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#8d857e]">
+                      <p className="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-[color:var(--dn-muted)]">
                         {t(lang, "bookingPopup.spaPackage")}
                       </p>
                       <div className="flex flex-wrap gap-2">
@@ -478,7 +478,7 @@ export function BookingModal({
                           return (
                             <span
                               key={row.id}
-                              className="inline-flex items-center gap-2 rounded-full border border-[#c9aea9] bg-[#e8e3de] px-3 py-1.5 text-xs font-semibold text-[#2f5e49]"
+                              className="inline-flex items-center gap-2 rounded-full border border-[var(--dn-clay-300)] bg-[var(--dn-linen)] px-3 py-1.5 text-xs font-semibold text-[color:var(--dn-cocoa-800)]"
                             >
                               <span>
                                 {row.serviceLabel}
@@ -510,8 +510,8 @@ export function BookingModal({
                         aria-pressed={selectedCategory === cat.id}
                         className={`cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
                           selectedCategory === cat.id
-                            ? "border-[#1b3d2e] bg-[#1b3d2e] text-white"
-                            : "border-[#d6cec8] bg-white text-[#1b3d2e] hover:border-[#976b68]"
+                            ? "border-[var(--dn-cocoa-950)] bg-[var(--dn-cocoa-950)] text-white"
+                            : "border-[var(--dn-stone)] bg-white text-[color:var(--dn-cocoa-950)] hover:border-[var(--dn-clay-600)]"
                         }`}
                       >
                         {cat.label}
@@ -532,13 +532,13 @@ export function BookingModal({
                       return (
                         <div
                           key={svc.id}
-                          className="overflow-hidden rounded-2xl border border-[#d6cec8] bg-[#faf8f5]"
+                          className="overflow-hidden rounded-2xl border border-[var(--dn-stone)] bg-[var(--dn-paper)]"
                         >
                           <button
                             type="button"
                             onClick={() => setExpandedServiceId(isExpanded ? null : svc.id)}
                             aria-expanded={isExpanded}
-                            className="flex w-full cursor-pointer items-center gap-3 p-3 text-left transition hover:bg-[#e8e3de]"
+                            className="flex w-full cursor-pointer items-center gap-3 p-3 text-left transition hover:bg-[var(--dn-linen)]"
                           >
                             <img
                               src={svc.imageUrl}
@@ -549,24 +549,24 @@ export function BookingModal({
                               loading="lazy"
                             />
                             <div className="min-w-0 flex-1">
-                              <p className="truncate text-sm font-semibold text-[#1b3d2e]">
+                              <p className="truncate text-sm font-semibold text-[color:var(--dn-cocoa-950)]">
                                 {svc.name}
                               </p>
-                              <p className="mt-0.5 text-xs text-[#6b625a]">
+                              <p className="mt-0.5 text-xs text-[color:var(--dn-umber)]">
                                 {durationsLabel} ·{" "}
-                                <strong className="text-[#976b68]">
+                                <strong className="text-[color:var(--dn-clay-600)]">
                                   {formatVnd(minPrice, lang)} đ
                                 </strong>
                               </p>
                             </div>
                             <div className="flex items-center gap-2">
                               {pickedCount > 0 && (
-                                <span className="inline-flex h-6 min-w-6 items-center justify-center rounded-full bg-[#976b68] px-1.5 text-xs font-bold text-white">
+                                <span className="inline-flex h-6 min-w-6 items-center justify-center rounded-full bg-[var(--dn-clay-600)] px-1.5 text-xs font-bold text-white">
                                   {pickedCount}
                                 </span>
                               )}
                               <span
-                                className={`text-[#6b625a] transition-transform ${
+                                className={`text-[color:var(--dn-umber)] transition-transform ${
                                   isExpanded ? "rotate-180" : ""
                                 }`}
                               >
@@ -576,7 +576,7 @@ export function BookingModal({
                           </button>
 
                           {isExpanded && (
-                            <div className="space-y-2 border-t border-[#e8e3de] bg-[#f4f1ed] p-3">
+                            <div className="space-y-2 border-t border-[var(--dn-linen)] bg-[var(--dn-ivory)] p-3">
                               {svc.priceOptions.map((opt) => {
                                 const picked = rows.find(
                                   (r) => r.serviceId === svc.id && r.optionId === opt.id
@@ -595,24 +595,24 @@ export function BookingModal({
                                     }}
                                     className={`flex cursor-pointer items-center justify-between rounded-xl border px-3.5 py-2.5 transition ${
                                       picked
-                                        ? "border-[#976b68] bg-[#e8e3de]"
-                                        : "border-[#d6cec8] bg-white hover:border-[#aa837f]"
+                                        ? "border-[var(--dn-clay-600)] bg-[var(--dn-linen)]"
+                                        : "border-[var(--dn-stone)] bg-white hover:border-[var(--dn-clay-500)]"
                                     }`}
                                   >
                                     <div className="flex items-center gap-3">
                                       <span
                                         className={`flex h-5 w-5 items-center justify-center rounded-full border text-xs ${
                                           picked
-                                            ? "border-[#1b3d2e] bg-[#1b3d2e] text-[#f4f1ed]"
-                                            : "border-[#b9b2aa]"
+                                            ? "border-[var(--dn-cocoa-950)] bg-[var(--dn-cocoa-950)] text-[color:var(--dn-ivory)]"
+                                            : "border-[var(--dn-taupe)]"
                                         }`}
                                       >
                                         {picked ? "✓" : ""}
                                       </span>
-                                      <span className="text-sm font-semibold text-[#1b3d2e]">
+                                      <span className="text-sm font-semibold text-[color:var(--dn-cocoa-950)]">
                                         {formatDurationShort(opt.durationMinutes, opt.code)}
                                       </span>
-                                      <span className="text-sm font-bold text-[#976b68]">
+                                      <span className="text-sm font-bold text-[color:var(--dn-clay-600)]">
                                         {formatVnd(opt.price, lang)} đ
                                       </span>
                                     </div>
@@ -625,24 +625,24 @@ export function BookingModal({
                                         <button
                                           type="button"
                                           onClick={() => updateGuests(picked.id, -1)}
-                                          className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-full border border-[#d6cec8] bg-white text-sm font-bold text-[#1b3d2e]"
+                                          className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-full border border-[var(--dn-stone)] bg-white text-sm font-bold text-[color:var(--dn-cocoa-950)]"
                                         >
                                           −
                                         </button>
-                                        <output className="min-w-5 text-center text-sm font-semibold text-[#1b3d2e]">
+                                        <output className="min-w-5 text-center text-sm font-semibold text-[color:var(--dn-cocoa-950)]">
                                           {picked.guests}
                                         </output>
                                         <button
                                           type="button"
                                           disabled={picked.guests >= MAX_GUESTS_PER_ITEM}
                                           onClick={() => updateGuests(picked.id, 1)}
-                                          className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-full bg-[#976b68] text-sm font-bold text-white disabled:opacity-40"
+                                          className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-full bg-[var(--dn-clay-600)] text-sm font-bold text-white disabled:opacity-40"
                                         >
                                           +
                                         </button>
                                       </div>
                                     ) : (
-                                      <span className="text-lg font-semibold text-[#976b68]">+</span>
+                                      <span className="text-lg font-semibold text-[color:var(--dn-clay-600)]">+</span>
                                     )}
                                   </div>
                                 );
@@ -665,7 +665,7 @@ export function BookingModal({
                       <button
                         type="button"
                         onClick={() => setActiveStepOverride("schedule")}
-                        className="cursor-pointer rounded-full bg-[#1b3d2e] px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-[#1b3d2e]"
+                        className="cursor-pointer rounded-full bg-[var(--dn-cocoa-950)] px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-[var(--dn-cocoa-950)]"
                       >
                         {t(lang, "bookingPopup.steps.schedule")} →
                       </button>
@@ -688,15 +688,15 @@ export function BookingModal({
                 >
                   <div className="space-y-5">
                     {selectedBranch && (
-                      <div className="rounded-2xl border border-[#d6cec8] bg-[#e8e3de] p-3">
-                        <p className="text-sm font-bold text-[#1b3d2e]">{selectedBranch.title}</p>
-                        <p className="mt-1 text-xs text-[#6b625a]">{selectedBranch.address}</p>
+                      <div className="rounded-2xl border border-[var(--dn-stone)] bg-[var(--dn-linen)] p-3">
+                        <p className="text-sm font-bold text-[color:var(--dn-cocoa-950)]">{selectedBranch.title}</p>
+                        <p className="mt-1 text-xs text-[color:var(--dn-umber)]">{selectedBranch.address}</p>
                       </div>
                     )}
 
                     {/* Date */}
                     <div>
-                      <p className="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#8d857e]">
+                      <p className="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-[color:var(--dn-muted)]">
                         {t(lang, "bookingPopup.schedule.dateLabel")}
                       </p>
                       <div className="flex gap-2 overflow-x-auto pb-2">
@@ -708,8 +708,8 @@ export function BookingModal({
                             aria-pressed={scheduleDate === day.value}
                             className={`flex min-w-[62px] shrink-0 cursor-pointer flex-col items-center rounded-2xl border px-3 py-2 transition ${
                               scheduleDate === day.value
-                                ? "border-[#1b3d2e] bg-[#1b3d2e] text-[#f4f1ed]"
-                                : "border-[#d6cec8] bg-white text-[#1b3d2e] hover:border-[#aa837f]"
+                                ? "border-[var(--dn-cocoa-950)] bg-[var(--dn-cocoa-950)] text-[color:var(--dn-ivory)]"
+                                : "border-[var(--dn-stone)] bg-white text-[color:var(--dn-cocoa-950)] hover:border-[var(--dn-clay-500)]"
                             }`}
                           >
                             <small className="text-[11px] opacity-80">{day.weekday}</small>
@@ -717,7 +717,7 @@ export function BookingModal({
                           </button>
                         ))}
                       </div>
-                      <label className="mt-2 inline-flex items-center gap-2 text-xs font-medium text-[#6b625a]">
+                      <label className="mt-2 inline-flex items-center gap-2 text-xs font-medium text-[color:var(--dn-umber)]">
                         <span>{t(lang, "bookingPopup.schedule.otherDay")}</span>
                         <input
                           type="date"
@@ -726,7 +726,7 @@ export function BookingModal({
                           max={dateRange.max}
                           value={scheduleDate}
                           onChange={(e) => setScheduleDate(e.target.value)}
-                          className="rounded-lg border border-[#d6cec8] bg-white px-2.5 py-1 text-xs text-[#1b3d2e]"
+                          className="rounded-lg border border-[var(--dn-stone)] bg-white px-2.5 py-1 text-xs text-[color:var(--dn-cocoa-950)]"
                         />
                       </label>
                       {fieldErrors.scheduleDate && (
@@ -739,10 +739,10 @@ export function BookingModal({
                     {/* Time Slots */}
                     <div>
                       <div className="mb-2 flex items-baseline justify-between gap-2">
-                        <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#8d857e]">
+                        <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[color:var(--dn-muted)]">
                           {t(lang, "bookingPopup.schedule.timeLabel")}
                         </p>
-                        <small className="text-xs text-[#8d857e]">09:00 – 23:00</small>
+                        <small className="text-xs text-[color:var(--dn-muted)]">09:00 – 23:00</small>
                       </div>
                       <div className="space-y-3">
                         {[
@@ -751,7 +751,7 @@ export function BookingModal({
                           { key: "evening", label: t(lang, "bookingPopup.schedule.evening"), slots: timeGroups.evening },
                         ].map((group) => (
                           <div key={group.key}>
-                            <p className="mb-1.5 text-xs font-semibold text-[#6b625a]">
+                            <p className="mb-1.5 text-xs font-semibold text-[color:var(--dn-umber)]">
                               {group.label}
                             </p>
                             <div className="flex flex-wrap gap-1.5">
@@ -763,8 +763,8 @@ export function BookingModal({
                                   aria-pressed={scheduleTime === slot}
                                   className={`cursor-pointer rounded-xl border px-3 py-1.5 text-xs font-semibold transition ${
                                     scheduleTime === slot
-                                      ? "border-[#1b3d2e] bg-[#1b3d2e] text-[#f4f1ed]"
-                                      : "border-[#d6cec8] bg-white text-[#1b3d2e] hover:border-[#aa837f]"
+                                      ? "border-[var(--dn-cocoa-950)] bg-[var(--dn-cocoa-950)] text-[color:var(--dn-ivory)]"
+                                      : "border-[var(--dn-stone)] bg-white text-[color:var(--dn-cocoa-950)] hover:border-[var(--dn-clay-500)]"
                                   }`}
                                 >
                                   {slot}
@@ -786,7 +786,7 @@ export function BookingModal({
                         <button
                           type="button"
                           onClick={() => setActiveStepOverride("details")}
-                          className="cursor-pointer rounded-full bg-[#1b3d2e] px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-[#1b3d2e]"
+                          className="cursor-pointer rounded-full bg-[var(--dn-cocoa-950)] px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-[var(--dn-cocoa-950)]"
                         >
                           {t(lang, "bookingPopup.steps.details")} →
                         </button>
@@ -809,7 +809,7 @@ export function BookingModal({
                   <div className="space-y-4">
                     <div className="grid gap-4 sm:grid-cols-2">
                       <div>
-                        <label htmlFor="bk-name" className="mb-1 block text-xs font-semibold text-[#1b3d2e]">
+                        <label htmlFor="bk-name" className="mb-1 block text-xs font-semibold text-[color:var(--dn-cocoa-950)]">
                           {t(lang, "bookingPopup.placeholders.fullName")} *
                         </label>
                         <input
@@ -822,7 +822,7 @@ export function BookingModal({
                             clearContactError("fullName");
                           }}
                           placeholder={t(lang, "bookingPopup.placeholders.fullName")}
-                          className="h-11 w-full rounded-xl border border-[#d6cec8] bg-white px-3.5 text-sm text-[#1b3d2e] outline-none focus:border-[#1b3d2e]"
+                          className="h-11 w-full rounded-xl border border-[var(--dn-stone)] bg-white px-3.5 text-sm text-[color:var(--dn-cocoa-950)] outline-none focus:border-[var(--dn-cocoa-950)]"
                         />
                         {fieldErrors.fullName && (
                           <p className="mt-1 text-xs text-red-600">{fieldErrors.fullName}</p>
@@ -830,7 +830,7 @@ export function BookingModal({
                       </div>
 
                       <div>
-                        <label htmlFor="bk-phone" className="mb-1 block text-xs font-semibold text-[#1b3d2e]">
+                        <label htmlFor="bk-phone" className="mb-1 block text-xs font-semibold text-[color:var(--dn-cocoa-950)]">
                           {t(lang, "bookingPopup.placeholders.phone")} *
                         </label>
                         <input
@@ -845,9 +845,9 @@ export function BookingModal({
                           placeholder={t(lang, "bookingPopup.placeholders.phone")}
                           autoComplete="tel"
                           aria-describedby="bk-phone-hint"
-                          className="h-11 w-full rounded-xl border border-[#d6cec8] bg-white px-3.5 text-sm text-[#1b3d2e] outline-none focus:border-[#1b3d2e]"
+                          className="h-11 w-full rounded-xl border border-[var(--dn-stone)] bg-white px-3.5 text-sm text-[color:var(--dn-cocoa-950)] outline-none focus:border-[var(--dn-cocoa-950)]"
                         />
-                        <p id="bk-phone-hint" className="mt-1 text-xs text-[#6b625a]">
+                        <p id="bk-phone-hint" className="mt-1 text-xs text-[color:var(--dn-umber)]">
                           {t(lang, "bookingPopup.phoneHint")}
                         </p>
                         {fieldErrors.phone && (
@@ -857,9 +857,9 @@ export function BookingModal({
                     </div>
 
                     <div>
-                      <label htmlFor="bk-email" className="mb-1 block text-xs font-semibold text-[#1b3d2e]">
+                      <label htmlFor="bk-email" className="mb-1 block text-xs font-semibold text-[color:var(--dn-cocoa-950)]">
                         {t(lang, "bookingPopup.placeholders.email")}{" "}
-                        <span className="font-normal text-[#8d857e]">
+                        <span className="font-normal text-[color:var(--dn-muted)]">
                           ({t(lang, "bookingPopup.optional")})
                         </span>
                       </label>
@@ -873,7 +873,7 @@ export function BookingModal({
                             clearContactError("email");
                           }}
                         placeholder="you@example.com"
-                        className="h-11 w-full rounded-xl border border-[#d6cec8] bg-white px-3.5 text-sm text-[#1b3d2e] outline-none focus:border-[#1b3d2e]"
+                        className="h-11 w-full rounded-xl border border-[var(--dn-stone)] bg-white px-3.5 text-sm text-[color:var(--dn-cocoa-950)] outline-none focus:border-[var(--dn-cocoa-950)]"
                       />
                       {fieldErrors.email && (
                         <p className="mt-1 text-xs text-red-600">{fieldErrors.email}</p>
@@ -884,7 +884,7 @@ export function BookingModal({
                       <button
                         type="button"
                         onClick={() => setShowExtraApps((v) => !v)}
-                        className="cursor-pointer text-xs font-semibold text-[#976b68] underline underline-offset-2"
+                        className="cursor-pointer text-xs font-semibold text-[color:var(--dn-clay-600)] underline underline-offset-2"
                       >
                         {showExtraApps ? "−" : "+"} WhatsApp / LINE / WeChat (
                         {t(lang, "bookingPopup.optional")})
@@ -896,30 +896,30 @@ export function BookingModal({
                             value={whatsappId}
                             onChange={(e) => setWhatsappId(e.target.value)}
                             placeholder="WhatsApp"
-                            className="h-10 rounded-xl border border-[#d6cec8] bg-white px-3 text-sm text-[#1b3d2e] outline-none focus:border-[#1b3d2e]"
+                            className="h-10 rounded-xl border border-[var(--dn-stone)] bg-white px-3 text-sm text-[color:var(--dn-cocoa-950)] outline-none focus:border-[var(--dn-cocoa-950)]"
                           />
                           <input
                             type="text"
                             value={lineId}
                             onChange={(e) => setLineId(e.target.value)}
                             placeholder="LINE ID"
-                            className="h-10 rounded-xl border border-[#d6cec8] bg-white px-3 text-sm text-[#1b3d2e] outline-none focus:border-[#1b3d2e]"
+                            className="h-10 rounded-xl border border-[var(--dn-stone)] bg-white px-3 text-sm text-[color:var(--dn-cocoa-950)] outline-none focus:border-[var(--dn-cocoa-950)]"
                           />
                           <input
                             type="text"
                             value={wechatId}
                             onChange={(e) => setWechatId(e.target.value)}
                             placeholder="WeChat ID"
-                            className="h-10 rounded-xl border border-[#d6cec8] bg-white px-3 text-sm text-[#1b3d2e] outline-none focus:border-[#1b3d2e]"
+                            className="h-10 rounded-xl border border-[var(--dn-stone)] bg-white px-3 text-sm text-[color:var(--dn-cocoa-950)] outline-none focus:border-[var(--dn-cocoa-950)]"
                           />
                         </div>
                       )}
                     </div>
 
                     <div>
-                      <label htmlFor="bk-note" className="mb-1 block text-xs font-semibold text-[#1b3d2e]">
+                      <label htmlFor="bk-note" className="mb-1 block text-xs font-semibold text-[color:var(--dn-cocoa-950)]">
                         {t(lang, "bookingPopup.specialRequirements")}{" "}
-                        <span className="font-normal text-[#8d857e]">
+                        <span className="font-normal text-[color:var(--dn-muted)]">
                           ({t(lang, "bookingPopup.optional")})
                         </span>
                       </label>
@@ -929,7 +929,7 @@ export function BookingModal({
                         value={notes}
                         onChange={(e) => setNotes(e.target.value)}
                         placeholder={t(lang, "bookingPopup.placeholders.note")}
-                        className="w-full rounded-xl border border-[#d6cec8] bg-white p-3 text-sm text-[#1b3d2e] outline-none focus:border-[#1b3d2e]"
+                        className="w-full rounded-xl border border-[var(--dn-stone)] bg-white p-3 text-sm text-[color:var(--dn-cocoa-950)] outline-none focus:border-[var(--dn-cocoa-950)]"
                       />
                     </div>
                   </div>
@@ -938,17 +938,17 @@ export function BookingModal({
 
               {/* Right Sticky Summary Cart */}
               <aside className="lg:col-span-4">
-                <div className="sticky top-0 rounded-2xl border border-[#d6cec8] bg-[#faf8f5] p-5 shadow-sm">
-                  <h3 className="font-[family-name:var(--f-disp)] text-2xl font-bold text-[#1b3d2e]">
+                <div className="sticky top-0 rounded-2xl border border-[var(--dn-stone)] bg-[var(--dn-paper)] p-5 shadow-sm">
+                  <h3 className="font-[family-name:var(--f-disp)] text-2xl font-bold text-[color:var(--dn-cocoa-950)]">
                     {t(lang, "bookingPopup.summary.title")}
                   </h3>
-                  <p className="mt-0.5 text-xs text-[#8d857e]">
+                  <p className="mt-0.5 text-xs text-[color:var(--dn-muted)]">
                     {t(lang, "bookingPopup.summary.subtitle")}
                   </p>
 
-                  <div className="mt-4 space-y-2.5 border-y border-[#e8e3de] py-4">
+                  <div className="mt-4 space-y-2.5 border-y border-[var(--dn-linen)] py-4">
                     {rows.length === 0 ? (
-                      <p className="text-sm text-[#8d857e]">
+                      <p className="text-sm text-[color:var(--dn-muted)]">
                         {t(lang, "bookingPopup.summary.empty")}
                       </p>
                     ) : (
@@ -959,13 +959,13 @@ export function BookingModal({
                         return (
                           <div key={r.id} className="flex items-start justify-between gap-2 text-sm">
                             <div>
-                              <p className="font-semibold text-[#1b3d2e]">{r.serviceLabel}</p>
-                              <p className="text-xs text-[#8d857e]">
+                              <p className="font-semibold text-[color:var(--dn-cocoa-950)]">{r.serviceLabel}</p>
+                              <p className="text-xs text-[color:var(--dn-muted)]">
                                 {formatDurationShort(opt?.durationMinutes, opt?.code)}
                                 {r.guests > 1 ? ` × ${r.guests}` : ""}
                               </p>
                             </div>
-                            <span className="shrink-0 font-bold text-[#1b3d2e]">
+                            <span className="shrink-0 font-bold text-[color:var(--dn-cocoa-950)]">
                               {formatVnd(lineTotal, lang)} đ
                             </span>
                           </div>
@@ -974,7 +974,7 @@ export function BookingModal({
                     )}
                   </div>
 
-                  <div className="mt-4 space-y-1.5 text-xs text-[#6b625a]">
+                  <div className="mt-4 space-y-1.5 text-xs text-[color:var(--dn-umber)]">
                     {selectedBranch && <p>📍 {selectedBranch.title}</p>}
                     {(scheduleDate || scheduleTime) && (
                       <p>🗓 {[scheduleDate, scheduleTime].filter(Boolean).join(" · ")}</p>
@@ -986,16 +986,16 @@ export function BookingModal({
                     )}
                   </div>
 
-                  <div className="mt-4 flex items-end justify-between border-t border-[#e8e3de] pt-4">
+                  <div className="mt-4 flex items-end justify-between border-t border-[var(--dn-linen)] pt-4">
                     <div>
-                      <p className="text-xs font-semibold text-[#6b625a]">
+                      <p className="text-xs font-semibold text-[color:var(--dn-umber)]">
                         {t(lang, "bookingPopup.totalAmount")}
                       </p>
-                      <p className="text-[11px] text-[#8d857e]">
+                      <p className="text-[11px] text-[color:var(--dn-muted)]">
                         {t(lang, "bookingPopup.summary.tipNote")}
                       </p>
                     </div>
-                    <strong className="font-[family-name:var(--f-disp)] text-2xl font-bold text-[#976b68]">
+                    <strong className="font-[family-name:var(--f-disp)] text-2xl font-bold text-[color:var(--dn-clay-600)]">
                       {formatVnd(totalAmount, lang)} đ
                     </strong>
                   </div>
@@ -1005,13 +1005,13 @@ export function BookingModal({
                     data-testid="booking-submit"
                     disabled={Boolean(blockingReason)}
                     onClick={handleSubmit}
-                    className="mt-5 flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-[linear-gradient(135deg,#aa837f,#84615e)] px-6 py-3.5 text-sm font-bold text-[#f4f1ed] font-bold shadow-[0_12px_28px_rgba(27,61,46,0.28)] transition hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-50"
+                    className="mt-5 flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-[linear-gradient(135deg,var(--dn-clay-500),var(--dn-clay-700))] px-6 py-3.5 text-sm font-bold text-[color:var(--dn-ivory)] font-bold shadow-[0_12px_28px_rgba(75,35,28,0.28)] transition hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-50"
                   >
                     {t(lang, "bookingPopup.bookNow")} →
                   </button>
 
                   {(blockingReason || bookingError) && (
-                    <p className="mt-2.5 text-center text-xs text-[#84615e]">{blockingReason || bookingError}</p>
+                    <p className="mt-2.5 text-center text-xs text-[color:var(--dn-clay-700)]">{blockingReason || bookingError}</p>
                   )}
                 </div>
               </aside>
@@ -1045,36 +1045,36 @@ function StepAccordion({
   children: React.ReactNode;
 }) {
   return (
-    <section className="overflow-hidden rounded-2xl border border-[#d6cec8] bg-[#faf8f5]">
+    <section className="overflow-hidden rounded-2xl border border-[var(--dn-stone)] bg-[var(--dn-paper)]">
       <button
         type="button"
         disabled={isLocked}
         aria-expanded={isOpen}
         onClick={onToggle}
-        className="flex w-full cursor-pointer items-center gap-3 px-4 py-3.5 text-left transition hover:bg-[#e8e3de] disabled:cursor-not-allowed disabled:opacity-55"
+        className="flex w-full cursor-pointer items-center gap-3 px-4 py-3.5 text-left transition hover:bg-[var(--dn-linen)] disabled:cursor-not-allowed disabled:opacity-55"
       >
         <span
           className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
             isDone
-              ? "bg-[#2f5e49] text-white"
+              ? "bg-[var(--dn-cocoa-800)] text-white"
               : isOpen
-              ? "bg-[#1b3d2e] text-[#f4f1ed]"
-              : "bg-[#e8e3de] text-[#6b625a]"
+              ? "bg-[var(--dn-cocoa-950)] text-[color:var(--dn-ivory)]"
+              : "bg-[var(--dn-linen)] text-[color:var(--dn-umber)]"
           }`}
         >
           {isDone ? "✓" : index}
         </span>
         <span className="min-w-0 flex-1">
-          <strong className="block text-sm font-bold text-[#1b3d2e]">{title}</strong>
+          <strong className="block text-sm font-bold text-[color:var(--dn-cocoa-950)]">{title}</strong>
           {summary && !isOpen && (
-            <small className="block truncate text-xs text-[#8d857e]">{summary}</small>
+            <small className="block truncate text-xs text-[color:var(--dn-muted)]">{summary}</small>
           )}
         </span>
         {!isOpen && !isLocked && (
-          <span className="text-xs font-semibold text-[#976b68]">{editLabel}</span>
+          <span className="text-xs font-semibold text-[color:var(--dn-clay-600)]">{editLabel}</span>
         )}
       </button>
-      {isOpen && <div className="border-t border-[#e8e3de] p-4">{children}</div>}
+      {isOpen && <div className="border-t border-[var(--dn-linen)] p-4">{children}</div>}
     </section>
   );
 }

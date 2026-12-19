@@ -85,19 +85,19 @@ export function PriceListPageView({ lang }: { lang: LangCode }) {
               )}
             </p>
             <ul
-              className="mt-4 flex flex-wrap gap-3 text-sm font-medium text-[#1b3d2e]"
+              className="mt-4 flex flex-wrap gap-3 text-sm font-medium text-[color:var(--dn-cocoa-950)]"
               aria-label={viEn(lang, "Điểm nổi bật", "Menu highlights")}
             >
-              <li className="inline-flex items-center gap-2 rounded-full border border-[#d6cec8] bg-[#faf8f5] px-3.5 py-1.5">
-                <Icon name="leaf" className="text-[#976b68]" />
+              <li className="inline-flex items-center gap-2 rounded-full border border-[var(--dn-stone)] bg-[var(--dn-paper)] px-3.5 py-1.5">
+                <Icon name="leaf" className="text-[color:var(--dn-clay-600)]" />
                 <span>{viEn(lang, "Thảo dược & tinh dầu thiên nhiên", "Natural herbs & oils")}</span>
               </li>
-              <li className="inline-flex items-center gap-2 rounded-full border border-[#d6cec8] bg-[#faf8f5] px-3.5 py-1.5">
-                <Icon name="star" className="text-[#976b68]" />
+              <li className="inline-flex items-center gap-2 rounded-full border border-[var(--dn-stone)] bg-[var(--dn-paper)] px-3.5 py-1.5">
+                <Icon name="star" className="text-[color:var(--dn-clay-600)]" />
                 <span>{viEn(lang, "Dermalogica chính hãng", "Authentic Dermalogica")}</span>
               </li>
-              <li className="inline-flex items-center gap-2 rounded-full border border-[#d6cec8] bg-[#faf8f5] px-3.5 py-1.5">
-                <Icon name="price" className="text-[#976b68]" />
+              <li className="inline-flex items-center gap-2 rounded-full border border-[var(--dn-stone)] bg-[var(--dn-paper)] px-3.5 py-1.5">
+                <Icon name="price" className="text-[color:var(--dn-clay-600)]" />
                 <span>{viEn(lang, "Giá đã gồm tip", "Tips included")}</span>
               </li>
             </ul>
@@ -275,11 +275,11 @@ export function PriceListPageView({ lang }: { lang: LangCode }) {
             </div>
 
             <div className="tc-notes grid gap-4 md:grid-cols-3">
-              <div className="rounded-2xl border border-[#d6cec8] bg-[#faf8f5] p-5">
-                <h3 className="text-xl font-semibold text-[#1b3d2e]">
+              <div className="rounded-2xl border border-[var(--dn-stone)] bg-[var(--dn-paper)] p-5">
+                <h3 className="text-xl font-semibold text-[color:var(--dn-cocoa-950)]">
                   {viEn(lang, "Đã bao gồm tip", "Tips Always Included")}
                 </h3>
-                <p className="mt-2 text-sm text-[#6b625a]">
+                <p className="mt-2 text-sm text-[color:var(--dn-umber)]">
                   {viEn(
                     lang,
                     "Mọi mức giá niêm yết trên website và tại quầy đều là giá trọn gói — không bắt buộc tip thêm, không phụ thu ẩn.",
@@ -287,11 +287,11 @@ export function PriceListPageView({ lang }: { lang: LangCode }) {
                   )}
                 </p>
               </div>
-              <div className="rounded-2xl border border-[#d6cec8] bg-[#faf8f5] p-5">
-                <h3 className="text-xl font-semibold text-[#1b3d2e]">
+              <div className="rounded-2xl border border-[var(--dn-stone)] bg-[var(--dn-paper)] p-5">
+                <h3 className="text-xl font-semibold text-[color:var(--dn-cocoa-950)]">
                   {viEn(lang, "Đưa đón miễn phí 5km", "Free 5 km Pickup")}
                 </h3>
-                <p className="mt-2 text-sm text-[#6b625a]">
+                <p className="mt-2 text-sm text-[color:var(--dn-umber)]">
                   {viEn(
                     lang,
                     "Hỗ trợ xe đưa đón miễn phí 2 chiều trong bán kính 5km cho liệu trình từ 90 phút trở lên (từ 2 khách).",
@@ -299,11 +299,11 @@ export function PriceListPageView({ lang }: { lang: LangCode }) {
                   )}
                 </p>
               </div>
-              <div className="rounded-2xl border border-[#d6cec8] bg-[#faf8f5] p-5">
-                <h3 className="text-xl font-semibold text-[#1b3d2e]">
+              <div className="rounded-2xl border border-[var(--dn-stone)] bg-[var(--dn-paper)] p-5">
+                <h3 className="text-xl font-semibold text-[color:var(--dn-cocoa-950)]">
                   {viEn(lang, "Giữ hành lý & phòng tắm", "Luggage & Showers")}
                 </h3>
-                <p className="mt-2 text-sm text-[#6b625a]">
+                <p className="mt-2 text-sm text-[color:var(--dn-umber)]">
                   {viEn(
                     lang,
                     "Khách mới đáp chuyến bay hoặc chờ check-in khách sạn có thể gửi hành lý và sử dụng phòng tắm miễn phí.",

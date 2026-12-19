@@ -115,7 +115,7 @@ export function NewsListPageView({
                       setCategory("");
                       setPage(1);
                     }}
-                    className="underline text-[#976b68]"
+                    className="underline text-[color:var(--dn-clay-600)]"
                   >
                     {viEn(lang, "Xóa bộ lọc", "Clear filter")}
                   </button>
@@ -260,7 +260,7 @@ export function NewsListPageView({
             <div className="nb-layout">
               <div className="nb-main">
                 {pagePosts.length === 0 ? (
-                  <div className="nb-empty rounded-2xl border border-dashed border-[#d6cec8] p-10 text-center text-[#6b625a]">
+                  <div className="nb-empty rounded-2xl border border-dashed border-[var(--dn-stone)] p-10 text-center text-[color:var(--dn-umber)]">
                     <p>{viEn(lang, "Không tìm thấy bài viết phù hợp.", "No matching articles found.")}</p>
                     <button
                       type="button"
@@ -280,7 +280,7 @@ export function NewsListPageView({
                       <article key={post.id} className="nb-card">
                         <Link
                           href={buildPublicHref(lang, `tin-tuc/${post.translation.slug}`)}
-                          className="nb-img block aspect-[16/10] overflow-hidden bg-[#e8e3de]"
+                          className="nb-img block aspect-[16/10] overflow-hidden bg-[var(--dn-linen)]"
                         >
                           {/* eslint-disable-next-line @next/next/no-img-element */}
                           <img
@@ -324,8 +324,8 @@ export function NewsListPageView({
                         aria-current={safePage === p ? "page" : undefined}
                         className={`h-10 w-10 rounded-full border text-sm font-semibold ${
                           safePage === p
-                            ? "border-[#1b3d2e] bg-[#1b3d2e] text-white"
-                            : "border-[#d6cec8] bg-[#faf8f5] text-[#1b3d2e] hover:border-[#976b68]"
+                            ? "border-[var(--dn-cocoa-950)] bg-[var(--dn-cocoa-950)] text-white"
+                            : "border-[var(--dn-stone)] bg-[var(--dn-paper)] text-[color:var(--dn-cocoa-950)] hover:border-[var(--dn-clay-600)]"
                         }`}
                       >
                         {p}
@@ -336,14 +336,14 @@ export function NewsListPageView({
               </div>
 
               <aside className="nb-side space-y-6">
-                <section className="nb-book rounded-2xl bg-[#1b3d2e] p-6 text-[#f4f1ed]">
-                  <p className="nb-side-k text-xs uppercase tracking-[0.18em] text-[#d7c2c0]">
+                <section className="nb-book rounded-2xl bg-[var(--dn-cocoa-950)] p-6 text-[color:var(--dn-ivory)]">
+                  <p className="nb-side-k text-xs uppercase tracking-[0.18em] text-[color:var(--dn-clay-200)]">
                     DANAMA SPA · DA NANG
                   </p>
-                  <h3 className="mt-2 font-serif text-2xl font-semibold text-[#f4f1ed]">
+                  <h3 className="mt-2 font-serif text-2xl font-semibold text-[color:var(--dn-ivory)]">
                     {viEn(lang, "Đặt lịch giữ phòng riêng", "Reserve Your Private Suite")}
                   </h3>
-                  <p className="mt-2 text-sm text-[#f4f1ed]/80">
+                  <p className="mt-2 text-sm text-[color:var(--dn-ivory)]/80">
                     {viEn(
                       lang,
                       "274 Đường 2 Tháng 9, Đà Nẵng · Mở cửa 9:00 – 23:45 hằng ngày.",
@@ -362,19 +362,19 @@ export function NewsListPageView({
                   </div>
                 </section>
 
-                <section className="nb-box rounded-2xl border border-[#d6cec8] bg-[#faf8f5] p-5">
-                  <h3 className="nb-side-h text-lg font-semibold text-[#1b3d2e]">
+                <section className="nb-box rounded-2xl border border-[var(--dn-stone)] bg-[var(--dn-paper)] p-5">
+                  <h3 className="nb-side-h text-lg font-semibold text-[color:var(--dn-cocoa-950)]">
                     {viEn(lang, "Liệu trình nổi bật", "Popular Treatments")}
                   </h3>
-                  <ul className="mt-3 divide-y divide-[#d6cec8]">
+                  <ul className="mt-3 divide-y divide-[var(--dn-stone)]">
                     {topServices.map((svc) => (
                       <li key={svc.id} className="py-2.5">
                         <Link
                           href={svc.detailLink}
-                          className="nb-svc flex items-center justify-between gap-2 text-sm font-medium text-[#1b3d2e] hover:text-[#976b68]"
+                          className="nb-svc flex items-center justify-between gap-2 text-sm font-medium text-[color:var(--dn-cocoa-950)] hover:text-[color:var(--dn-clay-600)]"
                         >
                           <span className="truncate">{svc.name}</span>
-                          <span className="shrink-0 text-xs text-[#976b68]">→</span>
+                          <span className="shrink-0 text-xs text-[color:var(--dn-clay-600)]">→</span>
                         </Link>
                       </li>
                     ))}

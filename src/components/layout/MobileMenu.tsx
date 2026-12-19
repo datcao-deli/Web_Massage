@@ -48,12 +48,12 @@ export function MobileMenu({
       />
       <aside
         className={cn(
-          "fixed left-0 top-0 z-[240] h-screen w-72 max-w-[82vw] overflow-y-auto overscroll-contain bg-[#f4f1ed] pb-10 shadow-[0_30px_80px_rgba(27,61,46,0.4)] transition-transform duration-500 [transition-timing-function:cubic-bezier(0.16,1,0.3,1)] md:hidden",
+          "fixed left-0 top-0 z-[240] h-screen w-72 max-w-[82vw] overflow-y-auto overscroll-contain bg-[var(--dn-ivory)] pb-10 shadow-[0_30px_80px_rgba(75,35,28,0.4)] transition-transform duration-500 [transition-timing-function:cubic-bezier(0.16,1,0.3,1)] md:hidden",
           isOpen ? "translate-x-0" : "-translate-x-full"
         )}
         aria-hidden={!isOpen}
       >
-        <div className="flex items-center justify-between border-b border-[#d6cec8] bg-[#1b3d2e] px-5 py-4">
+        <div className="flex items-center justify-between border-b border-[var(--dn-stone)] bg-[var(--dn-cocoa-950)] px-5 py-4">
           <img
             src="/images/brand/logo-danama-light.png"
             alt="Danama"
@@ -64,7 +64,7 @@ export function MobileMenu({
           <button
             type="button"
             onClick={onClose}
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-[#d7c2c0]/35 bg-[#234d3a] text-[#d7c2c0]"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--dn-clay-200)]/35 bg-[var(--dn-cocoa-900)] text-[color:var(--dn-clay-200)]"
             aria-label="Close menu"
           >
             <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2">
@@ -105,7 +105,7 @@ export function MobileMenu({
                       className={cn(
                         "flex w-full items-center justify-between rounded-full px-3 py-2 text-left text-sm font-semibold transition",
                         isActive(item.href)
-                          ? "bg-[linear-gradient(135deg,#e3d0ce,#c9aea9)] text-[#1b3d2e] font-bold shadow-[0_12px_28px_rgba(27,61,46,0.28)]"
+                          ? "bg-[linear-gradient(135deg,var(--dn-blush),var(--dn-clay-300))] text-[color:var(--dn-cocoa-950)] font-bold shadow-[0_12px_28px_rgba(75,35,28,0.28)]"
                           : "text-black/80 hover:text-black"
                       )}
                       aria-expanded={open}
@@ -154,7 +154,7 @@ export function MobileMenu({
                   className={cn(
                     "rounded-full px-4 py-3 text-sm font-semibold transition",
                     isActive(item.href)
-                      ? "bg-[linear-gradient(135deg,#e3d0ce,#c9aea9)] text-[#1b3d2e] font-bold shadow-[0_12px_28px_rgba(27,61,46,0.28)]"
+                      ? "bg-[linear-gradient(135deg,var(--dn-blush),var(--dn-clay-300))] text-[color:var(--dn-cocoa-950)] font-bold shadow-[0_12px_28px_rgba(75,35,28,0.28)]"
                       : "text-black/70 hover:text-black"
                   )}
                 >

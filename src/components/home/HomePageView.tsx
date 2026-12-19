@@ -51,7 +51,7 @@ export function HomePageView({ lang }: { lang: LangCode }) {
 
       {/* 2. Continuous Scrolling USP Marquee Strip */}
       <div
-        className="dn-marquee bg-[#1b3d2e] py-3.5 text-[#f4f1ed] border-y border-[#d7c2c0]/15 overflow-hidden"
+        className="dn-marquee bg-[var(--dn-cocoa-950)] py-3.5 text-[color:var(--dn-ivory)] border-y border-[var(--dn-clay-200)]/15 overflow-hidden"
         role="region"
         aria-label={viEn(lang, "Điểm nổi bật tại Danama Spa", "Danama Spa highlights")}
       >
@@ -65,9 +65,9 @@ export function HomePageView({ lang }: { lang: LangCode }) {
               >
                 {[...ticker, ...ticker].map((item, idx) => (
                   <span key={`${dupIdx}-${idx}-${item.text}`} className="inline-flex shrink-0 items-center gap-2.5">
-                    <Icon name={item.icon} className="h-4 w-4 shrink-0 text-[#d7c2c0]" />
+                    <Icon name={item.icon} className="h-4 w-4 shrink-0 text-[color:var(--dn-clay-200)]" />
                     <span className="whitespace-nowrap">{item.text}</span>
-                    <span className="ml-[26px] text-[#d7c2c0]/40" aria-hidden="true">
+                    <span className="ml-[26px] text-[color:var(--dn-clay-200)]/40" aria-hidden="true">
                       ✦
                     </span>
                   </span>
@@ -83,7 +83,7 @@ export function HomePageView({ lang }: { lang: LangCode }) {
         <div className="wrap">
           <div className="grid items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <div className="overflow-hidden rounded-[26px] border border-[#d6cec8] bg-[#faf8f5] p-2 shadow-sm">
+              <div className="overflow-hidden rounded-[26px] border border-[var(--dn-stone)] bg-[var(--dn-paper)] p-2 shadow-sm">
                 <img
                   src="/images/danama/danama_hero_lobby.jpg"
                   alt="Danama Spa Da Nang"
@@ -96,14 +96,14 @@ export function HomePageView({ lang }: { lang: LangCode }) {
               <p className="eyebrow">
                 {viEn(lang, "Chào mừng đến với Danama Spa", "Welcome to Danama Spa")}
               </p>
-              <h1 className="font-[family-name:var(--f-disp)] text-4xl font-bold leading-tight text-[#1b3d2e] sm:text-5xl">
+              <h1 className="font-[family-name:var(--f-disp)] text-4xl font-bold leading-tight text-[color:var(--dn-cocoa-950)] sm:text-5xl">
                 {viEn(
                   lang,
                   "Không gian spa phong cách Á Đông gần biển Mỹ Khê",
                   "An Asian-inspired spa space near My Khe Beach"
                 )}
               </h1>
-              <p className="text-base leading-relaxed text-[#6b625a]">
+              <p className="text-base leading-relaxed text-[color:var(--dn-umber)]">
                 {viEn(
                   lang,
                   "Tọa lạc tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng. Chúng tôi kết hợp kỹ thuật trị liệu phương Đông cổ truyền, thảo dược núi Trà My, tinh dầu thiên nhiên và mỹ phẩm Dermalogica chính hãng — với bảng giá minh bạch đã bao gồm tip.",
@@ -161,9 +161,9 @@ export function HomePageView({ lang }: { lang: LangCode }) {
             {privileges.map((item) => (
               <article
                 key={item.title}
-                className="overflow-hidden rounded-[22px] border border-[#d6cec8] bg-[#faf8f5] shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+                className="overflow-hidden rounded-[22px] border border-[var(--dn-stone)] bg-[var(--dn-paper)] shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
               >
-                <div className="aspect-[16/10] w-full overflow-hidden bg-[#e8e3de]">
+                <div className="aspect-[16/10] w-full overflow-hidden bg-[var(--dn-linen)]">
                   <img
                     src={item.image}
                     alt={item.title}
@@ -172,13 +172,13 @@ export function HomePageView({ lang }: { lang: LangCode }) {
                   />
                 </div>
                 <div className="p-5">
-                  <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#e8e3de] text-[#84615e]">
+                  <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-[var(--dn-linen)] text-[color:var(--dn-clay-700)]">
                     <Icon name={item.icon} />
                   </div>
-                  <h3 className="font-[family-name:var(--f-disp)] text-2xl font-bold text-[#1b3d2e]">
+                  <h3 className="font-[family-name:var(--f-disp)] text-2xl font-bold text-[color:var(--dn-cocoa-950)]">
                     {item.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#6b625a]">
+                  <p className="mt-2 text-sm leading-relaxed text-[color:var(--dn-umber)]">
                     {item.description}
                   </p>
                 </div>
@@ -234,7 +234,7 @@ export function HomePageView({ lang }: { lang: LangCode }) {
               return (
                 <article
                   key={combo.id}
-                  className="flex flex-col overflow-hidden rounded-[24px] border border-[#d6cec8] bg-[#faf8f5] shadow-sm"
+                  className="flex flex-col overflow-hidden rounded-[24px] border border-[var(--dn-stone)] bg-[var(--dn-paper)] shadow-sm"
                 >
                   <div className="relative aspect-[16/10] overflow-hidden">
                     <img
@@ -243,29 +243,29 @@ export function HomePageView({ lang }: { lang: LangCode }) {
                       className="h-full w-full object-cover"
                       loading="lazy"
                     />
-                    <span className="absolute left-3.5 top-3.5 rounded-full bg-[#1b3d2e]/88 px-3 py-1 text-xs font-semibold text-[#d7c2c0]">
+                    <span className="absolute left-3.5 top-3.5 rounded-full bg-[var(--dn-cocoa-950)]/88 px-3 py-1 text-xs font-semibold text-[color:var(--dn-clay-200)]">
                       Combo 0{idx + 1}
                     </span>
                     {firstOpt && (
-                      <span className="absolute bottom-3 right-3 rounded-full bg-[#84615e] px-3.5 py-1 text-xs font-bold text-[#f4f1ed] shadow">
+                      <span className="absolute bottom-3 right-3 rounded-full bg-[var(--dn-clay-700)] px-3.5 py-1 text-xs font-bold text-[color:var(--dn-ivory)] shadow">
                         {viEn(lang, "Từ", "From")} {formatVnd(firstOpt.price, lang)} đ
                       </span>
                     )}
                   </div>
                   <div className="flex flex-1 flex-col p-5">
-                    <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#976b68]">
+                    <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[color:var(--dn-clay-600)]">
                       {firstOpt?.durationMinutes} {viEn(lang, "phút", "min")} ·{" "}
                       {viEn(lang, "đã gồm tip", "tip included")}
                     </p>
-                    <h3 className="mt-1.5 font-[family-name:var(--f-disp)] text-2xl font-bold text-[#1b3d2e]">
-                      <Link href={combo.detailLink} className="hover:text-[#976b68]">
+                    <h3 className="mt-1.5 font-[family-name:var(--f-disp)] text-2xl font-bold text-[color:var(--dn-cocoa-950)]">
+                      <Link href={combo.detailLink} className="hover:text-[color:var(--dn-clay-600)]">
                         {combo.name}
                       </Link>
                     </h3>
-                    <p className="mt-2 flex-1 text-sm leading-relaxed text-[#6b625a]">
+                    <p className="mt-2 flex-1 text-sm leading-relaxed text-[color:var(--dn-umber)]">
                       {combo.description}
                     </p>
-                    <div className="mt-5 flex items-center justify-between gap-3 border-t border-[#e8e3de] pt-4">
+                    <div className="mt-5 flex items-center justify-between gap-3 border-t border-[var(--dn-linen)] pt-4">
                       <BookingTriggerButton
                         className="btn btn-orange"
                         serviceId={combo.id}
@@ -356,15 +356,15 @@ export function HomePageView({ lang }: { lang: LangCode }) {
             ].map((card) => (
               <div
                 key={card.title}
-                className="rounded-[22px] border border-[#d7c2c0]/18 bg-[#234d3a]/55 p-6"
+                className="rounded-[22px] border border-[var(--dn-clay-200)]/18 bg-[var(--dn-cocoa-900)]/55 p-6"
               >
-                <div className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-full bg-[#d7c2c0]/18 text-[#d7c2c0]">
+                <div className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-full bg-[var(--dn-clay-200)]/18 text-[color:var(--dn-clay-200)]">
                   <Icon name={card.icon} />
                 </div>
-                <h3 className="font-[family-name:var(--f-disp)] text-2xl font-bold text-[#f4f1ed]">
+                <h3 className="font-[family-name:var(--f-disp)] text-2xl font-bold text-[color:var(--dn-ivory)]">
                   {card.title}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#e8e3de]/80">{card.desc}</p>
+                <p className="mt-2 text-sm leading-relaxed text-[color:var(--dn-linen)]/80">{card.desc}</p>
               </div>
             ))}
           </div>
@@ -407,7 +407,7 @@ export function HomePageView({ lang }: { lang: LangCode }) {
             {GUEST_REVIEWS.map((rev) => (
               <article
                 key={rev.author}
-                className="flex flex-col justify-between rounded-[22px] border border-[#d6cec8] bg-[#faf8f5] p-6 shadow-sm"
+                className="flex flex-col justify-between rounded-[22px] border border-[var(--dn-stone)] bg-[var(--dn-paper)] p-6 shadow-sm"
               >
                 <div>
                   <div className="flex items-center gap-3">
@@ -421,18 +421,18 @@ export function HomePageView({ lang }: { lang: LangCode }) {
                         loading="lazy"
                       />
                     ) : (
-                      <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#1b3d2e] text-sm font-bold text-[#d7c2c0]">
+                      <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[var(--dn-cocoa-950)] text-sm font-bold text-[color:var(--dn-clay-200)]">
                         {rev.author.slice(0, 1)}
                       </div>
                     )}
                     <div>
-                      <p className="font-bold text-[#1b3d2e]">{rev.author}</p>
-                      <p className="text-xs text-[#8d857e]">
-                        {rev.platform} · <span className="text-[#b59472]">★★★★★</span>
+                      <p className="font-bold text-[color:var(--dn-cocoa-950)]">{rev.author}</p>
+                      <p className="text-xs text-[color:var(--dn-muted)]">
+                        {rev.platform} · <span className="text-[color:var(--dn-sand)]">★★★★★</span>
                       </p>
                     </div>
                   </div>
-                  <p className="mt-4 text-sm leading-relaxed text-[#6b625a]">
+                  <p className="mt-4 text-sm leading-relaxed text-[color:var(--dn-umber)]">
                     &ldquo;{rev.text}&rdquo;
                   </p>
                 </div>
@@ -440,7 +440,7 @@ export function HomePageView({ lang }: { lang: LangCode }) {
                   href={rev.sourceUrl}
                   target="_blank"
                   rel="noopener noreferrer nofollow"
-                  className="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-[#976b68] hover:underline"
+                  className="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-[color:var(--dn-clay-600)] hover:underline"
                 >
                   {viEn(lang, "Đọc nguồn đánh giá", "Read original review")} ↗
                 </a>
@@ -464,9 +464,9 @@ export function HomePageView({ lang }: { lang: LangCode }) {
               <Link
                 key={art.source}
                 href={art.href}
-                className="group flex flex-col overflow-hidden rounded-[20px] border border-[#d6cec8] bg-[#faf8f5] shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+                className="group flex flex-col overflow-hidden rounded-[20px] border border-[var(--dn-stone)] bg-[var(--dn-paper)] shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
               >
-                <div className="aspect-[16/10] overflow-hidden bg-[#e8e3de]">
+                <div className="aspect-[16/10] overflow-hidden bg-[var(--dn-linen)]">
                   <img
                     src={art.image}
                     alt={isVi ? art.titleVi : art.titleEn}
@@ -475,13 +475,13 @@ export function HomePageView({ lang }: { lang: LangCode }) {
                   />
                 </div>
                 <div className="flex flex-1 flex-col p-4">
-                  <span className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#976b68]">
+                  <span className="text-[11px] font-bold uppercase tracking-[0.14em] text-[color:var(--dn-clay-600)]">
                     {art.source} · {art.date}
                   </span>
-                  <h3 className="mt-1.5 flex-1 text-sm font-semibold leading-snug text-[#1b3d2e] group-hover:text-[#976b68]">
+                  <h3 className="mt-1.5 flex-1 text-sm font-semibold leading-snug text-[color:var(--dn-cocoa-950)] group-hover:text-[color:var(--dn-clay-600)]">
                     {isVi ? art.titleVi : art.titleEn}
                   </h3>
-                  <span className="mt-3 text-xs font-semibold text-[#6b625a]">
+                  <span className="mt-3 text-xs font-semibold text-[color:var(--dn-umber)]">
                     {isVi ? "Đọc bài viết →" : "Read article →"}
                   </span>
                 </div>
@@ -509,7 +509,7 @@ export function HomePageView({ lang }: { lang: LangCode }) {
             {posts.map((post) => (
               <article
                 key={post.id}
-                className="group flex flex-col overflow-hidden rounded-[22px] border border-[#d6cec8] bg-[#faf8f5] shadow-sm"
+                className="group flex flex-col overflow-hidden rounded-[22px] border border-[var(--dn-stone)] bg-[var(--dn-paper)] shadow-sm"
               >
                 <Link
                   href={buildPublicHref(lang, `tin-tuc/${post.translation.slug}`)}
@@ -523,18 +523,18 @@ export function HomePageView({ lang }: { lang: LangCode }) {
                   />
                 </Link>
                 <div className="flex flex-1 flex-col p-5">
-                  <span className="text-xs text-[#8d857e]">
+                  <span className="text-xs text-[color:var(--dn-muted)]">
                     {formatDateDisplay(post.publishedAt, lang)}
                   </span>
-                  <h3 className="mt-1.5 line-clamp-2 font-[family-name:var(--f-disp)] text-xl font-bold leading-snug text-[#1b3d2e]">
+                  <h3 className="mt-1.5 line-clamp-2 font-[family-name:var(--f-disp)] text-xl font-bold leading-snug text-[color:var(--dn-cocoa-950)]">
                     <Link
                       href={buildPublicHref(lang, `tin-tuc/${post.translation.slug}`)}
-                      className="hover:text-[#976b68]"
+                      className="hover:text-[color:var(--dn-clay-600)]"
                     >
                       {post.translation.title}
                     </Link>
                   </h3>
-                  <p className="mt-2 line-clamp-3 flex-1 text-xs leading-relaxed text-[#6b625a]">
+                  <p className="mt-2 line-clamp-3 flex-1 text-xs leading-relaxed text-[color:var(--dn-umber)]">
                     {post.translation.excerpt}
                   </p>
                 </div>
@@ -559,14 +559,14 @@ export function HomePageView({ lang }: { lang: LangCode }) {
               <p className="eyebrow">
                 {viEn(lang, "Câu hỏi thường gặp", "Frequently asked questions")}
               </p>
-              <h2 className="font-[family-name:var(--f-disp)] text-4xl font-bold leading-tight text-[#1b3d2e]">
+              <h2 className="font-[family-name:var(--f-disp)] text-4xl font-bold leading-tight text-[color:var(--dn-cocoa-950)]">
                 {viEn(
                   lang,
                   "Tại sao nên chọn Danama Spa & Massage",
                   "Helpful details before your visit"
                 )}
               </h2>
-              <p className="text-sm leading-relaxed text-[#6b625a]">
+              <p className="text-sm leading-relaxed text-[color:var(--dn-umber)]">
                 {viEn(
                   lang,
                   "Danama Spa & Massage tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng — giá đã gồm tip, hỗ trợ gửi hành lý, phòng tắm miễn phí và mở cửa đến 23:45 mỗi ngày.",
@@ -598,25 +598,25 @@ export function HomePageView({ lang }: { lang: LangCode }) {
           <div className="grid items-start gap-10 lg:grid-cols-12">
             <div className="space-y-5 lg:col-span-5">
               <p className="eyebrow">Danama Spa</p>
-              <h2 className="font-[family-name:var(--f-disp)] text-4xl font-bold text-[#1b3d2e]">
+              <h2 className="font-[family-name:var(--f-disp)] text-4xl font-bold text-[color:var(--dn-cocoa-950)]">
                 {viEn(lang, "Cần tư vấn trước khi ghé?", "Need advice before your visit?")}
               </h2>
-              <p className="text-sm leading-relaxed text-[#6b625a]">
+              <p className="text-sm leading-relaxed text-[color:var(--dn-umber)]">
                 {viEn(
                   lang,
                   "274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng · Mở cửa mỗi ngày 9:00 – 23:45.",
                   "274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang · Open daily 9:00 AM – 11:45 PM."
                 )}
               </p>
-              <div className="space-y-2 text-sm font-semibold text-[#1b3d2e]">
+              <div className="space-y-2 text-sm font-semibold text-[color:var(--dn-cocoa-950)]">
                 <p>
                   Hotline:{" "}
-                  <a href="tel:0766780495" className="text-[#976b68] hover:underline">
+                  <a href="tel:0766780495" className="text-[color:var(--dn-clay-600)] hover:underline">
                     0766780495
                   </a>
                 </p>
               </div>
-              <ul className="space-y-2 text-sm text-[#6b625a]">
+              <ul className="space-y-2 text-sm text-[color:var(--dn-umber)]">
                 <li>✓ {viEn(lang, "Giá đã gồm tip · Thanh toán tại spa", "Prices include tips · Pay at the spa")}</li>
                 <li>
                   ✓{" "}

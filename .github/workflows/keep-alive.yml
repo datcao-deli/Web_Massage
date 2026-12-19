@@ -1,0 +1,25 @@
+name: Danama keep-alive
+
+on:
+  schedule:
+    - cron: "3-58/5 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check the running Next.js server
+        env:
+          SITE_URL: https://web-massage.onrender.com
+        run: |
+          result=$(curl --proto '=https' --fail --silent --show-error \
+            --connect-timeout 10 --max-time 75 --retry 1 \
+            "${SITE_URL%/}/api/health")
+          if [ "$result" != "danama-ok" ]; then
+            echo "Unexpected response from /api/health" >&2
+            exit 1
+          fi

@@ -52,7 +52,7 @@ export function SlugPageView(props: ServiceDetailProps | PolicyDetailProps) {
         <div className="flow">
           <section className="sec">
             <div className="wrap max-w-4xl">
-              <article className="rounded-3xl border border-[#d6cec8] bg-[#faf8f5] p-6 sm:p-10 shadow-sm">
+              <article className="rounded-3xl border border-[var(--dn-stone)] bg-[var(--dn-paper)] p-6 sm:p-10 shadow-sm">
                 <div
                   className="pd-prose"
                   dangerouslySetInnerHTML={{ __html: html }}
@@ -125,8 +125,8 @@ function ServiceDetailInner({
                     aria-current={isCurrent ? "page" : undefined}
                     className={`shrink-0 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
                       isCurrent
-                        ? "border-[#1b3d2e] bg-[#1b3d2e] text-[#f4f1ed]"
-                        : "border-[#d6cec8] bg-[#faf8f5] text-[#1b3d2e] hover:border-[#976b68]"
+                        ? "border-[var(--dn-cocoa-950)] bg-[var(--dn-cocoa-950)] text-[color:var(--dn-ivory)]"
+                        : "border-[var(--dn-stone)] bg-[var(--dn-paper)] text-[color:var(--dn-cocoa-950)] hover:border-[var(--dn-clay-600)]"
                     }`}
                   >
                     {item.name}
@@ -156,7 +156,7 @@ function ServiceDetailInner({
             </div>
 
             <div className="dt-info rv-up">
-              <p className="dt-lbl uppercase tracking-[0.14em] text-xs font-bold text-[#976b68]">
+              <p className="dt-lbl uppercase tracking-[0.14em] text-xs font-bold text-[color:var(--dn-clay-600)]">
                 {getServiceCategoryBucket(service)}
               </p>
               <h1>{service.name}</h1>
@@ -207,21 +207,21 @@ function ServiceDetailInner({
                 </BookingTriggerButton>
               </div>
 
-              <ul className="mt-5 grid gap-2 text-sm text-[#6b625a] sm:grid-cols-2">
+              <ul className="mt-5 grid gap-2 text-sm text-[color:var(--dn-umber)] sm:grid-cols-2">
                 <li className="flex items-center gap-2">
-                  <Icon name="price" className="text-[#976b68]" />
+                  <Icon name="price" className="text-[color:var(--dn-clay-600)]" />
                   <span>{viEn(lang, "Giá đã bao gồm tiền tip", "Tips already included")}</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <Icon name="shuttle" className="text-[#976b68]" />
+                  <Icon name="shuttle" className="text-[color:var(--dn-clay-600)]" />
                   <span>{viEn(lang, "Đưa đón miễn phí 5km (90'+)", "Free 5 km pickup (90'+)")}</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <Icon name="luggage" className="text-[#976b68]" />
+                  <Icon name="luggage" className="text-[color:var(--dn-clay-600)]" />
                   <span>{viEn(lang, "Giữ hành lý & phòng tắm miễn phí", "Free luggage & showers")}</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <Icon name="clock" className="text-[#976b68]" />
+                  <Icon name="clock" className="text-[color:var(--dn-clay-600)]" />
                   <span>{viEn(lang, "Mở cửa 9:00 – 23:45 hằng ngày", "Open 9:00 AM – 11:45 PM")}</span>
                 </li>
               </ul>
@@ -245,7 +245,7 @@ function ServiceDetailInner({
               <p className="kicker">{viEn(lang, "Chi tiết liệu trình", "Treatment Guide")}</p>
               <h2>{service.name}</h2>
             </div>
-            <div className="dt-what-txt cms-content rounded-3xl border border-[#d6cec8] bg-[#faf8f5] p-6 sm:p-10">
+            <div className="dt-what-txt cms-content rounded-3xl border border-[var(--dn-stone)] bg-[var(--dn-paper)] p-6 sm:p-10">
               <div
                 className="pd-prose"
                 dangerouslySetInnerHTML={{ __html: detailHtml }}
@@ -267,7 +267,7 @@ function ServiceDetailInner({
                   const first = item.priceOptions[0];
                   return (
                     <article key={item.id} className="card svc-card">
-                      <Link href={item.detailLink} className="card-img block aspect-[4/3] overflow-hidden bg-[#e8e3de]">
+                      <Link href={item.detailLink} className="card-img block aspect-[4/3] overflow-hidden bg-[var(--dn-linen)]">
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                           src={item.imageUrl}
@@ -281,12 +281,12 @@ function ServiceDetailInner({
                           <Link href={item.detailLink}>{item.name}</Link>
                         </h3>
                         {first && (
-                          <p className="mt-1 text-sm font-semibold text-[#976b68]">
+                          <p className="mt-1 text-sm font-semibold text-[color:var(--dn-clay-600)]">
                             {viEn(lang, "Từ", "From")} {formatVnd(first.price, lang)}₫ ·{" "}
                             {first.durationMinutes}&apos;
                           </p>
                         )}
-                        <div className="mt-4 flex items-center justify-between gap-2 pt-3 border-t border-[#d6cec8]">
+                        <div className="mt-4 flex items-center justify-between gap-2 pt-3 border-t border-[var(--dn-stone)]">
                           <BookingTriggerButton
                             className="btn btn-orange btn-sm"
                             serviceId={item.id}
@@ -298,7 +298,7 @@ function ServiceDetailInner({
                           </BookingTriggerButton>
                           <Link
                             href={item.detailLink}
-                            className="text-sm font-semibold text-[#2f5e49] hover:text-[#976b68]"
+                            className="text-sm font-semibold text-[color:var(--dn-cocoa-800)] hover:text-[color:var(--dn-clay-600)]"
                           >
                             {viEn(lang, "Chi tiết", "Details")} →
                           </Link>
