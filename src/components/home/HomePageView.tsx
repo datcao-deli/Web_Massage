@@ -351,7 +351,7 @@ export function HomePageView({ lang }: { lang: LangCode }) {
               {
                 icon: "clock" as const,
                 title: viEn(lang, "Mở cửa mỗi ngày", "Open daily"),
-                desc: "09:00 AM – 23:45 PM",
+                desc: "07:30 – 19:30",
               },
             ].map((card) => (
               <div
@@ -569,12 +569,12 @@ export function HomePageView({ lang }: { lang: LangCode }) {
               <p className="text-sm leading-relaxed text-[color:var(--dn-umber)]">
                 {viEn(
                   lang,
-                  "Danama Spa & Massage tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng — giá đã gồm tip, hỗ trợ gửi hành lý, phòng tắm miễn phí và mở cửa đến 23:45 mỗi ngày.",
-                  "Danama Spa & Massage at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang — tips included, private rooms, luggage storage, complimentary showers, and late hours until 11:45 PM."
+                  "Danama Spa & Massage tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng — giá đã gồm tip, hỗ trợ gửi hành lý, phòng tắm miễn phí và mở cửa từ 7:30 đến 19:30 mỗi ngày.",
+                  "Danama Spa & Massage at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang — tips included, private rooms, luggage storage, complimentary showers, and open daily from 7:30 AM to 7:30 PM."
                 )}
               </p>
               <div className="flex flex-wrap gap-3 pt-2">
-                <a className="btn btn-line" href="tel:0766780495">
+                <a className="btn btn-line" href="tel:0935668313">
                   <Icon name="phone" />
                   {viEn(lang, "Gọi cho chúng tôi", "Call us")}
                 </a>
@@ -604,15 +604,15 @@ export function HomePageView({ lang }: { lang: LangCode }) {
               <p className="text-sm leading-relaxed text-[color:var(--dn-umber)]">
                 {viEn(
                   lang,
-                  "274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng · Mở cửa mỗi ngày 9:00 – 23:45.",
-                  "274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang · Open daily 9:00 AM – 11:45 PM."
+                  "274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng · Mở cửa mỗi ngày 7:30 – 19:30.",
+                  "274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang · Open daily 7:30 AM – 7:30 PM."
                 )}
               </p>
               <div className="space-y-2 text-sm font-semibold text-[color:var(--dn-cocoa-950)]">
                 <p>
                   Hotline:{" "}
-                  <a href="tel:0766780495" className="text-[color:var(--dn-clay-600)] hover:underline">
-                    0766780495
+                  <a href="tel:0935668313" className="text-[color:var(--dn-clay-600)] hover:underline">
+                    0935 668 313
                   </a>
                 </p>
               </div>

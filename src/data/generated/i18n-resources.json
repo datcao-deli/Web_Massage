@@ -177,7 +177,7 @@
           "afternoon": "Buổi chiều",
           "evening": "Buổi tối",
           "otherDay": "Ngày khác",
-          "timeDescription": "Vui lòng chọn thời gian từ 09:30 đến 23:45. Nhân viên sẽ xác nhận lại khung giờ chính xác theo tình trạng phòng."
+          "timeDescription": "Vui lòng chọn thời gian từ 07:30 đến 19:30. Nhân viên sẽ xác nhận lại khung giờ chính xác theo tình trạng phòng."
         },
         "bankInfo": {
           "accountNumber": "Số tài khoản: 4789717",
@@ -191,7 +191,7 @@
           "email": "Vui lòng nhập email.",
           "scheduleDate": "Vui lòng chọn ngày.",
           "scheduleDateRange": "Vui lòng chọn ngày trong hôm nay đến tối đa 90 ngày tới.",
-          "scheduleTime": "Vui lòng chọn giờ từ 09:30 đến 23:45.",
+          "scheduleTime": "Vui lòng chọn giờ từ 07:30 đến 19:30.",
           "services": "Vui lòng chọn dịch vụ.",
           "branch": "Vui lòng chọn cơ sở trước khi tiếp xúc.",
           "invalidName": "Vui lòng nhập họ tên hợp lệ.",
@@ -532,7 +532,7 @@
           "afternoon": "Afternoon",
           "evening": "Evening",
           "otherDay": "Another day",
-          "timeDescription": "Choose a time between 09:30 and 23:45. Our team will confirm the exact slot after checking room and therapist availability."
+          "timeDescription": "Choose a time between 07:30 and 19:30. Our team will confirm the exact slot after checking room and therapist availability."
         },
         "bankInfo": {
           "accountNumber": "Account number: 4789717",
@@ -546,7 +546,7 @@
           "email": "Please enter your email.",
           "scheduleDate": "Please select a date.",
           "scheduleDateRange": "Please choose a date from today through the next 90 days.",
-          "scheduleTime": "Please select a time between 09:30 and 23:45.",
+          "scheduleTime": "Please select a time between 07:30 and 19:30.",
           "services": "Please select services.",
           "branch": "Please select a branch before continuing.",
           "invalidName": "Please enter a valid full name.",
@@ -887,7 +887,7 @@
           "afternoon": "오후",
           "evening": "저녁",
           "otherDay": "다른 날짜",
-          "timeDescription": "09:30~23:45 사이의 시간을 선택해 주세요. 객실과 테라피스트 일정을 확인한 뒤 정확한 시간을 안내해 드립니다."
+          "timeDescription": "07:30~19:30 사이의 시간을 선택해 주세요. 객실과 테라피스트 일정을 확인한 뒤 정확한 시간을 안내해 드립니다."
         },
         "bankInfo": {
           "accountNumber": "계좌 번호: 4789717",
@@ -901,7 +901,7 @@
           "email": "이메일을 입력해 주세요.",
           "scheduleDate": "방문 날짜를 선택해 주세요.",
           "scheduleDateRange": "오늘부터 90일 이내의 날짜를 선택해 주세요.",
-          "scheduleTime": "09:30~23:45 사이의 시간을 선택해 주세요.",
+          "scheduleTime": "07:30~19:30 사이의 시간을 선택해 주세요.",
           "services": "서비스를 선택해 주세요.",
           "branch": "계속하려면 지점을 선택해 주세요.",
           "invalidName": "올바른 성함을 입력해 주세요.",
@@ -1242,7 +1242,7 @@
           "afternoon": "午後",
           "evening": "夜",
           "otherDay": "別の日",
-          "timeDescription": "09:30〜23:45の間でお選びください。個室とセラピストの空き状況を確認後、確定時間をご連絡します。"
+          "timeDescription": "07:30〜19:30の間でお選びください。個室とセラピストの空き状況を確認後、確定時間をご連絡します。"
         },
         "bankInfo": {
           "accountNumber": "口座番号：4789717",
@@ -1256,7 +1256,7 @@
           "email": "メールアドレスを入力してください。",
           "scheduleDate": "ご来店日を選択してください。",
           "scheduleDateRange": "本日から90日以内の日付を選択してください。",
-          "scheduleTime": "09:30〜23:45の間で時間を選択してください。",
+          "scheduleTime": "07:30〜19:30の間で時間を選択してください。",
           "services": "施術を選択してください。",
           "branch": "続行する前に店舗を選択してください。",
           "invalidName": "有効なお名前を入力してください。",
@@ -1597,7 +1597,7 @@
           "afternoon": "День",
           "evening": "Вечер",
           "otherDay": "Другой день",
-          "timeDescription": "Выберите время с 09:30 до 23:45. Мы подтвердим точный слот после проверки доступности кабинета и специалиста."
+          "timeDescription": "Выберите время с 07:30 до 19:30. Мы подтвердим точный слот после проверки доступности кабинета и специалиста."
         },
         "bankInfo": {
           "accountNumber": "Номер счёта: 4789717",
@@ -1611,7 +1611,7 @@
           "email": "Введите адрес электронной почты.",
           "scheduleDate": "Выберите дату посещения.",
           "scheduleDateRange": "Выберите дату в пределах следующих 90 дней.",
-          "scheduleTime": "Выберите время с 09:30 до 23:45.",
+          "scheduleTime": "Выберите время с 07:30 до 19:30.",
           "services": "Выберите услуги.",
           "branch": "Сначала выберите филиал.",
           "invalidName": "Введите корректное имя.",
@@ -1952,7 +1952,7 @@
           "afternoon": "下午",
           "evening": "晚上",
           "otherDay": "其他日期",
-          "timeDescription": "請選擇 09:30 至 23:45 之間的時間。我們會確認房間與按摩師安排後，再回覆確切時段。"
+          "timeDescription": "請選擇 07:30 至 19:30 之間的時間。我們會確認房間與按摩師安排後，再回覆確切時段。"
         },
         "bankInfo": {
           "accountNumber": "帳號：4789717",
@@ -1966,7 +1966,7 @@
           "email": "請輸入電子郵件。",
           "scheduleDate": "請選擇到店日期。",
           "scheduleDateRange": "請選擇今天至未來 90 天內的日期。",
-          "scheduleTime": "請選擇 09:30 至 23:45 之間的時間。",
+          "scheduleTime": "請選擇 07:30 至 19:30 之間的時間。",
           "services": "請選擇服務項目。",
           "branch": "請先選擇分店再繼續。",
           "invalidName": "請輸入有效姓名。",

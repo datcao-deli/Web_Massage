@@ -742,7 +742,7 @@ export function BookingModal({
                         <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[color:var(--dn-muted)]">
                           {t(lang, "bookingPopup.schedule.timeLabel")}
                         </p>
-                        <small className="text-xs text-[color:var(--dn-muted)]">09:00 – 23:00</small>
+                        <small className="text-xs text-[color:var(--dn-muted)]">07:30 – 19:30</small>
                       </div>
                       <div className="space-y-3">
                         {[

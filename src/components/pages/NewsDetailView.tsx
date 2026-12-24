@@ -133,8 +133,8 @@ export function NewsDetailView({
                   <p className="text-sm text-[color:var(--dn-umber)]">
                     {viEn(
                       lang,
-                      "274 Đường 2 Tháng 9, Đà Nẵng · Giá đã gồm tip · Mở cửa 9:00 – 23:45",
-                      "274 2 Thang 9 Street, Da Nang · Tips included · Open 9:00 AM – 11:45 PM"
+                      "274 Đường 2 Tháng 9, Đà Nẵng · Giá đã gồm tip · Mở cửa 7:30 – 19:30",
+                      "274 2 Thang 9 Street, Da Nang · Tips included · Open 7:30 AM – 7:30 PM"
                     )}
                   </p>
                 </div>

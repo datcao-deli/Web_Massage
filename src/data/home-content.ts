@@ -296,7 +296,7 @@ export const HOME_FAQS_VI = [
   {
     question: "Danama Spa mở cửa đến mấy giờ?",
     answer:
-      "Danama Spa tại 274 Đường 2 Tháng 9, Đà Nẵng mở cửa hằng ngày từ 9:00 sáng đến 23:45 tối (nhận lịch cuối lúc 23:00), rất thuận tiện sau bữa tối hoặc trước chuyến bay đêm.",
+      "Danama Spa tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng mở cửa hằng ngày từ 7:30 sáng đến 19:30 tối.",
   },
   {
     question: "Đến Danama Spa nên đặt dịch vụ nào?",
@@ -338,7 +338,7 @@ export const HOME_FAQS_EN = [
   {
     question: "What are Danama Spa's opening hours?",
     answer:
-      "We are open daily from 9:00 AM to 11:45 PM (last booking at 11:00 PM), making it easy to unwind after dinner or before a late flight.",
+      "We are open daily from 7:30 AM to 7:30 PM at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang.",
   },
   {
     question: "Which treatment is most popular for first-time guests?",

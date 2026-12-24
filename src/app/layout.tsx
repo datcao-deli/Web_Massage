@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: "Danama Spa Da Nang — Massage & Wellness in Da Nang",
     description:
-      "274 2 Thang 9 Street, Da Nang · Hotline 0766780495 · Transparent prices with tips included.",
+      "274 2 Thang 9 Street, Da Nang · Hotline 0935668313 · Transparent prices with tips included.",
   },
 };
 

@@ -346,8 +346,8 @@ export function NewsListPageView({
                   <p className="mt-2 text-sm text-[color:var(--dn-ivory)]/80">
                     {viEn(
                       lang,
-                      "274 Đường 2 Tháng 9, Đà Nẵng · Mở cửa 9:00 – 23:45 hằng ngày.",
-                      "274 2 Thang 9 Street, Da Nang · Open daily 9:00 AM – 11:45 PM."
+                      "274 Đường 2 Tháng 9, Đà Nẵng · Mở cửa 7:30 – 19:30 hằng ngày.",
+                      "274 2 Thang 9 Street, Da Nang · Open daily 7:30 AM – 7:30 PM."
                     )}
                   </p>
                   <div className="mt-4 flex flex-col gap-2">
@@ -355,9 +355,9 @@ export function NewsListPageView({
                       <Icon name="calendar" />
                       <span>{viEn(lang, "Đặt lịch ngay", "Book Now")}</span>
                     </BookingTriggerButton>
-                    <a href="tel:0766780495" className="btn btn-ghost btn-block btn-sm">
+                    <a href="tel:0935668313" className="btn btn-ghost btn-block btn-sm">
                       <Icon name="phone" />
-                      <span>0766780495</span>
+                      <span>0935 668 313</span>
                     </a>
                   </div>
                 </section>

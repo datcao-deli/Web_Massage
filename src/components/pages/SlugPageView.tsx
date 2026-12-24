@@ -222,7 +222,7 @@ function ServiceDetailInner({
                 </li>
                 <li className="flex items-center gap-2">
                   <Icon name="clock" className="text-[color:var(--dn-clay-600)]" />
-                  <span>{viEn(lang, "Mở cửa 9:00 – 23:45 hằng ngày", "Open 9:00 AM – 11:45 PM")}</span>
+                  <span>{viEn(lang, "Mở cửa 7:30 – 19:30 hằng ngày", "Open 7:30 AM – 7:30 PM")}</span>
                 </li>
               </ul>
 

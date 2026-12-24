@@ -320,7 +320,7 @@ export function PriceListPageView({ lang }: { lang: LangCode }) {
           <div className="wrap">
             <div className="tc-band">
               <div>
-                <p className="kicker kicker-l">DANAMA SPA · 9:00 – 23:45</p>
+                <p className="kicker kicker-l">DANAMA SPA · 7:30 – 19:30</p>
                 <h2>
                   {viEn(
                     lang,

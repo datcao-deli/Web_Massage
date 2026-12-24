@@ -6,10 +6,10 @@ export const SITE_URL = "https://danamaspa.vn";
 export const SITE_NAME = "Danama Spa Da Nang";
 export const SITE_COMPANY_NAME = "Công ty TNHH Thẩm Mỹ Viện Quốc Tế Danama – Nha khoa Quốc tế Danama";
 export const SITE_SLOGAN = "DANAMA - CÙNG PHÁT TRIỂN, CÙNG KIẾN TẠO GIÁ TRỊ.";
-export const SITE_ZALO_URL = "https://zalo.me/0766780495";
+export const SITE_ZALO_URL = "https://zalo.me/0935668313";
 export const SITE_EMAIL = "thammyviennhakhoaquoctedanama@gmail.com";
-export const SITE_PHONE_DISPLAY = "076 678 0495";
-export const SITE_PHONE_TEL = "tel:0766780495";
+export const SITE_PHONE_DISPLAY = "0935 668 313";
+export const SITE_PHONE_TEL = "tel:0935668313";
 export const SITE_ADDRESS_VI = "274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng";
 export const SITE_ADDRESS_EN = "274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang";
 export const SITE_MAP_URL =
@@ -26,37 +26,37 @@ export const PUBLIC_CONFIG_RAW: Record<string, string> = {
 export const TOPBAR_BY_LANG: Record<LangCode, TopBarConfig> = {
   vi: {
     address: SITE_ADDRESS_VI,
-    hours: "9 giờ sáng - 23 giờ 45 tối",
+    hours: "7:30 - 19:30",
     phonePrimary: SITE_PHONE_DISPLAY,
     phoneSecondary: "",
   },
   en: {
     address: SITE_ADDRESS_EN,
-    hours: "9:00 AM - 11:45 PM",
+    hours: "7:30 AM - 7:30 PM",
     phonePrimary: SITE_PHONE_DISPLAY,
     phoneSecondary: "",
   },
   ko: {
     address: SITE_ADDRESS_EN,
-    hours: "9:00 AM - 11:45 PM",
+    hours: "7:30 AM - 7:30 PM",
     phonePrimary: SITE_PHONE_DISPLAY,
     phoneSecondary: "",
   },
   zh: {
     address: SITE_ADDRESS_EN,
-    hours: "9:00 AM - 11:45 PM",
+    hours: "7:30 AM - 7:30 PM",
     phonePrimary: SITE_PHONE_DISPLAY,
     phoneSecondary: "",
   },
   ja: {
     address: SITE_ADDRESS_EN,
-    hours: "9:00 AM - 11:45 PM",
+    hours: "7:30 AM - 7:30 PM",
     phonePrimary: SITE_PHONE_DISPLAY,
     phoneSecondary: "",
   },
   ru: {
     address: SITE_ADDRESS_EN,
-    hours: "9:00 AM - 11:45 PM",
+    hours: "7:30 AM - 7:30 PM",
     phonePrimary: SITE_PHONE_DISPLAY,
     phoneSecondary: "",
   },
@@ -172,7 +172,7 @@ export function getBranches(lang: LangCode): BranchInfo[] {
         lang === "vi"
           ? "274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng, Việt Nam"
           : "274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang, Vietnam",
-      hours: lang === "vi" ? "9:00 – 23:45 hằng ngày" : "9:00 AM - 11:45 PM daily",
+      hours: lang === "vi" ? "7:30 – 19:30 hằng ngày" : "7:30 AM - 7:30 PM daily",
       hotline: SITE_PHONE_DISPLAY,
       telHref: SITE_PHONE_TEL,
       ratingText: lang === "vi" ? "4,9" : "4.9",

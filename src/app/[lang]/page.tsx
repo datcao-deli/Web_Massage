@@ -13,13 +13,13 @@ export async function generateMetadata({
   return {
     title: viEn(
       lang,
-      "Danama Spa Đà Nẵng — Massage & Trị Liệu Gần Biển Mỹ Khê",
-      "Danama Spa Da Nang — Massage & Wellness Near My Khe Beach"
+      "Danama Spa Đà Nẵng — Massage & Trị Liệu Tại 274 Đường 2 Tháng 9",
+      "Danama Spa Da Nang — Massage & Wellness at 274 2 Thang 9 Street"
     ),
     description: viEn(
       lang,
-      "Danama Spa & Massage tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng. Hotline 0766780495, 21 liệu trình trị liệu, giá niêm yết đã gồm tip.",
-      "Danama Spa & Massage at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang. Hotline 0766780495, 21 signature therapies, tips included."
+      "Danama Spa & Massage tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng. Hotline 0935668313, 21 liệu trình trị liệu, giá niêm yết đã gồm tip.",
+      "Danama Spa & Massage at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang. Hotline 0935668313, 21 signature therapies, tips included."
     ),
   };
 }

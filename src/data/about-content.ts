@@ -24,7 +24,7 @@ export function getAboutContent(lang: LangCode) {
     title: isVi ? "Danama Spa & Massage Đà Nẵng" : "Danama Spa & Massage Da Nang",
     lead: isVi
       ? "Tại Danama Spa, chúng tôi không chỉ cung cấp dịch vụ massage, mà mang đến một giải pháp trị liệu toàn diện cho sức khỏe và tinh thần của bạn. Giữa thị trường spa đa dạng tại Đà Nẵng, Danama Spa khẳng định vị thế nhờ vào sự kết hợp hoàn hảo giữa kỹ thuật cổ truyền và tiêu chuẩn phục vụ hiện đại."
-      : "At Danama Spa, we go beyond simple massage to deliver holistic restoration for both body and mind. Near My Khe Beach in Da Nang, we unite time-honored Eastern therapy techniques with attentive modern hospitality.",
+      : "At Danama Spa, we go beyond simple massage to deliver holistic restoration for both body and mind. Located at 274 2 Thang 9 Street in Da Nang, we unite time-honored Eastern therapy techniques with attentive modern hospitality.",
     stats: [
       { value: "274", label: isVi ? "Đường 2 Tháng 9, Đà Nẵng" : "2 Thang 9 Street, Da Nang" },
       {
@@ -60,8 +60,8 @@ export function getAboutContent(lang: LangCode) {
         icon: "luggage" as const,
         title: isVi ? "Tiện cho khách du lịch" : "Traveler-Friendly Care",
         body: isVi
-          ? "Giữ hành lý và phòng tắm miễn phí, đưa đón cho liệu trình từ 90 phút, mở cửa đến 23:45."
-          : "Free luggage storage and showers, complimentary pickup for 90+ min treatments, open until 11:45 PM.",
+          ? "Giữ hành lý và phòng tắm miễn phí, đưa đón cho liệu trình từ 90 phút, mở cửa 7:30 – 19:30."
+          : "Free luggage storage and showers, complimentary pickup for 90+ min treatments, open 7:30 AM – 7:30 PM.",
       },
     ],
     vows: [

@@ -43,8 +43,8 @@ export function ContactPageView({ lang }: { lang: LangCode }) {
             <p className="tc-lead">
               {viEn(
                 lang,
-                "Tọa lạc tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng. Liên hệ trực tiếp qua Hotline/Zalo 076 678 0495 hoặc đặt lịch trực tuyến nhanh chóng.",
-                "Located at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang. Reach our reception via Hotline/Zalo 076 678 0495 or reserve online."
+                "Tọa lạc tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng. Liên hệ trực tiếp qua Hotline/Zalo 0935 668 313 hoặc đặt lịch trực tuyến nhanh chóng.",
+                "Located at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang. Reach our reception via Hotline/Zalo 0935 668 313 or reserve online."
               )}
             </p>
           </div>

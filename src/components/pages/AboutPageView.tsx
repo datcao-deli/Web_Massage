@@ -91,8 +91,8 @@ export function AboutPageView({ lang }: { lang: LangCode }) {
               <p>
                 {viEn(
                   lang,
-                  "Tọa lạc tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng — mở cửa mỗi ngày từ 9:00 đến 23:45.",
-                  "Located at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang — open daily 9:00 AM to 11:45 PM."
+                  "Tọa lạc tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng — mở cửa mỗi ngày từ 7:30 đến 19:30.",
+                  "Located at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang — open daily 7:30 AM to 7:30 PM."
                 )}
               </p>
             </div>

@@ -98,16 +98,16 @@ const POST_SEEDS: PostSeed[] = [
     categorySlug: "spa-in-da-nang",
     thumbnailUrl: "/images/danama/danama_hero_lobby.jpg",
     vi: {
-      title: "TOP 10 địa chỉ massage Võ Nguyên Giáp Đà Nẵng thư giãn, gần biển",
-      slug: "massage-vo-nguyen-giap-da-nang",
+      title: "Trải nghiệm massage thư giãn tại 274 Đường 2 Tháng 9, Đà Nẵng",
+      slug: "massage-duong-2-thang-9-da-nang",
       excerpt:
-        "Khám phá Top 10 địa chỉ massage Võ Nguyên Giáp Đà Nẵng gần biển Mỹ Khê, không gian riêng tư, dịch vụ thư giãn và giá minh bạch cùng Danama Spa.",
+        "Khám phá không gian massage trị liệu yên tĩnh tại 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng — phòng riêng tư, liệu trình đa dạng và giá niêm yết minh bạch cùng Danama Spa.",
     },
     en: {
-      title: "TOP 10 Massage Vo Nguyen Giap Da Nang Spas Near My Khe Beach",
-      slug: "massage-vo-nguyen-giap-da-nang",
+      title: "Relaxing Massage & Spa Sanctuary at 274 2 Thang 9 Street, Da Nang",
+      slug: "massage-duong-2-thang-9-da-nang",
       excerpt:
-        "Discover the top 10 massage Vo Nguyen Giap Da Nang spas near My Khe Beach. Enjoy private spaces, relaxing treatments, and transparent prices with Danama Spa.",
+        "Discover a serene massage sanctuary at 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang — private suites, tailored body therapies, and transparent tip-inclusive pricing at Danama Spa.",
     },
   },
   {
@@ -119,13 +119,13 @@ const POST_SEEDS: PostSeed[] = [
       title: "TOP 10 địa chỉ massage nữ Đà Nẵng thư giãn, riêng tư, giá tốt",
       slug: "massage-nu-da-nang",
       excerpt:
-        "Khám phá Top 10 địa chỉ massage nữ Đà Nẵng dành cho du khách, không gian riêng tư, gần biển Mỹ Khê, dịch vụ thư giãn và giá minh bạch cùng Danama Spa.",
+        "Khám phá địa chỉ massage nữ Đà Nẵng dành cho du khách tại 274 Đường 2 Tháng 9, Phường Hòa Cường — không gian riêng tư, dịch vụ thư giãn và giá minh bạch cùng Danama Spa.",
     },
     en: {
       title: "Top 10 Best Massage Spas for Women in Da Nang – Private & Affordable",
       slug: "women-massage-da-nang",
       excerpt:
-        "Discover the top 10 massage spas for women in Da Nang, ideal for tourists. Enjoy private spaces, relaxing treatments, transparent prices, and locations near My Khe Beach.",
+        "Discover private, relaxing massage care for women in Da Nang at 274 2 Thang 9 Street, Hoa Cuong Ward — tailored treatments and transparent prices at Danama Spa.",
     },
   },
   {
@@ -299,13 +299,13 @@ const POST_SEEDS: PostSeed[] = [
       title: "Massage Sau Khi Đi Biển Tại Đà Nẵng - Mẹo Chăm Sóc Da Cháy Nắng",
       slug: "massage-sau-khi-di-bien-da-nang",
       excerpt:
-        "Massage thư giãn sau khi đi biển tại Đà Nẵng giúp giảm mỏi chân và làm dịu làn da nhạy cảm. Khám phá các mẹo phục hồi nhẹ nhàng gần Biển Mỹ Khê.",
+        "Massage thư giãn sau khi đi biển tại Đà Nẵng giúp giảm mỏi chân và làm dịu làn da nhạy cảm. Ghé ngay Danama Spa tại 274 Đường 2 Tháng 9 để phục hồi nhẹ nhàng.",
     },
     en: {
       title: "Massage After a Beach Day in Da Nang - Sunburn Care Tips",
       slug: "massage-after-beach-da-nang",
       excerpt:
-        "Massage after beach day in Da Nang helps relieve tired legs and soothe sensitive skin. Discover gentle recovery tips near My Khe Beach.",
+        "Massage after a beach day in Da Nang helps relieve tired legs and soothe sensitive skin. Visit Danama Spa at 274 2 Thang 9 Street for gentle recovery.",
     },
   },
   {
@@ -314,16 +314,16 @@ const POST_SEEDS: PostSeed[] = [
     categorySlug: "spa-in-da-nang",
     thumbnailUrl: "/images/danama/danama_booking_sanctuary.jpg",
     vi: {
-      title: "TOP 20+ Địa Chỉ Massage Đà Nẵng Thư Giãn, Chất Lượng",
+      title: "Địa Chỉ Massage Đà Nẵng Thư Giãn, Chất Lượng Tại Đường 2 Tháng 9",
       slug: "massage-da-nang",
       excerpt:
-        "TOP 20+ địa chỉ massage Đà Nẵng uy tín, giá tốt gồm Danama Spa và các điểm đến nổi bật gần biển Mỹ Khê với dịch vụ minh bạch.",
+        "Khám phá địa chỉ massage Đà Nẵng uy tín, giá tốt tại 274 Đường 2 Tháng 9, Phường Hòa Cường — không gian riêng tư và dịch vụ minh bạch cùng Danama Spa.",
     },
     en: {
-      title: "TOP 20+ Best Massage Da Nang Spas: Trusted Services & Affordable Prices",
+      title: "Best Massage Da Nang Spa at 2 Thang 9 Street: Trusted & Transparent",
       slug: "massage-da-nang",
       excerpt:
-        "Looking for the best massage Da Nang services? Explore 20+ trusted massage spas in Da Nang offering relaxing treatments and transparent prices.",
+        "Looking for a trusted massage spa in Da Nang? Visit Danama Spa at 274 2 Thang 9 Street, Hoa Cuong Ward for relaxing treatments and transparent prices.",
     },
   },
 ];
@@ -335,7 +335,7 @@ function buildArticleContent(post: PostSeed, isVi: boolean): string {
       <p><em>${tr.excerpt}</em></p>
       <figure><img src="${post.thumbnailUrl}" alt="${tr.title}" /><figcaption>${tr.title} — Danama Spa Đà Nẵng</figcaption></figure>
       <h2>1. Vì sao nên chọn trải nghiệm spa chuẩn tại Đà Nẵng?</h2>
-      <p>Sau những giờ di chuyển, tắm biển Mỹ Khê hay khám phá Bà Nà Hills và phố cổ Hội An, cơ thể thường tích tụ mệt mỏi ở vùng cổ vai gáy, lưng dưới và bàn chân. Một liệu trình trị liệu bài bản kéo dài 60–120 phút giúp thả lỏng sâu từng nhóm cơ, cải thiện tuần hoàn máu và mang lại giấc ngủ trọn vẹn.</p>
+      <p>Sau những giờ di chuyển, dạo bờ sông Hàn hay khám phá Bà Nà Hills và phố cổ Hội An, cơ thể thường tích tụ mệt mỏi ở vùng cổ vai gáy, lưng dưới và bàn chân. Một liệu trình trị liệu bài bản kéo dài 60–120 phút giúp thả lỏng sâu từng nhóm cơ, cải thiện tuần hoàn máu và mang lại giấc ngủ trọn vẹn.</p>
       <h2>2. Quy trình chăm sóc chuẩn 5 bước tại Danama Spa</h2>
       <ul>
         <li><strong>Bước 1 – Đón tiếp & tư vấn thể trạng:</strong> Thưởng thức trà thảo mộc ấm, chọn lực massage (nhẹ, vừa, mạnh) và vùng cần tập trung hoặc cần tránh.</li>
@@ -345,7 +345,7 @@ function buildArticleContent(post: PostSeed, isVi: boolean): string {
         <li><strong>Bước 5 – Nghỉ ngơi & thưởng thức đồ uống nhẹ:</strong> Thưởng thức trà gừng ấm cùng bánh nhẹ trong không gian yên tĩnh.</li>
       </ul>
       <h2>3. Thông tin địa chỉ Danama Spa Đà Nẵng</h2>
-      <p>Tại <strong>274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng</strong>, Danama Spa áp dụng bảng giá minh bạch đã bao gồm tiền tip, mở cửa hằng ngày từ <strong>9:00 đến 23:45</strong>, hỗ trợ giữ hành lý, phòng tắm miễn phí và đưa đón trong bán kính 5km cho liệu trình từ 90 phút.</p>
+      <p>Tại <strong>274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng</strong>, Danama Spa áp dụng bảng giá minh bạch đã bao gồm tiền tip, mở cửa hằng ngày từ <strong>7:30 đến 19:30</strong>, hỗ trợ giữ hành lý, phòng tắm miễn phí và đưa đón trong bán kính 5km cho liệu trình từ 90 phút.</p>
     `;
   }
 
@@ -353,7 +353,7 @@ function buildArticleContent(post: PostSeed, isVi: boolean): string {
     <p><em>${tr.excerpt}</em></p>
     <figure><img src="${post.thumbnailUrl}" alt="${tr.title}" /><figcaption>${tr.title} — Danama Spa Da Nang</figcaption></figure>
     <h2>1. Why Wellness Recovery Matters During Your Da Nang Trip</h2>
-    <p>After flights, walking around Marble Mountains and Hoi An, or a full afternoon along My Khe Beach, tension naturally gathers in your neck, shoulders, lower back, and legs. A 60-to-120-minute guided therapy session releases deep muscle knots, restores circulation, and helps you sleep soundly.</p>
+    <p>After flights, strolling along the Han Riverfront, or exploring Marble Mountains and Hoi An, tension naturally gathers in your neck, shoulders, lower back, and legs. A 60-to-120-minute guided therapy session releases deep muscle knots, restores circulation, and helps you sleep soundly.</p>
     <h2>2. Danama Spa's 5-Step Sanctuary Ritual</h2>
     <ul>
       <li><strong>Step 1 – Welcome Tea & Consultation:</strong> Share your preferred pressure (gentle, medium, or firm) and focus areas with your therapist.</li>
@@ -363,7 +363,7 @@ function buildArticleContent(post: PostSeed, isVi: boolean): string {
       <li><strong>Step 5 – Post-Session Refreshment:</strong> Enjoy warm herbal tea and light snacks in our quiet lounge.</li>
     </ul>
     <h2>3. Visiting Danama Spa in Da Nang</h2>
-    <p>Located at <strong>274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang</strong>, Danama Spa offers one transparent price menu with tips already included. We are open daily from <strong>9:00 AM to 11:45 PM</strong>, with complimentary showers, luggage storage, and free 5 km pickup for 90+ minute treatments.</p>
+    <p>Located at <strong>274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang</strong>, Danama Spa offers one transparent price menu with tips already included. We are open daily from <strong>7:30 AM to 7:30 PM</strong>, with complimentary showers, luggage storage, and free 5 km pickup for 90+ minute treatments.</p>
   `;
 }
 

@@ -26,6 +26,16 @@ const nextConfig: NextConfig = {
         destination: "/vi/:path*",
         permanent: true,
       },
+      {
+        source: "/:lang(vi|en|ko|zh|ja|ru)/tin-tuc/massage-vo-nguyen-giap-da-nang",
+        destination: "/:lang/tin-tuc/massage-duong-2-thang-9-da-nang",
+        permanent: true,
+      },
+      {
+        source: "/tin-tuc/massage-vo-nguyen-giap-da-nang",
+        destination: "/tin-tuc/massage-duong-2-thang-9-da-nang",
+        permanent: true,
+      },
     ];
   },
   async rewrites() {

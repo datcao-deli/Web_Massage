@@ -1,8 +1,8 @@
 import { LANG_LOCALE_TAG } from "@/lib/i18n";
 import type { LangCode } from "@/types/spa";
 
-export const OPENING_TIME = "09:00";
-export const CLOSING_TIME = "23:00";
+export const OPENING_TIME = "07:30";
+export const CLOSING_TIME = "19:30";
 export const MAX_BOOKING_SERVICES = 8;
 export const MAX_GUESTS_PER_ITEM = 10;
 export const MAX_TOTAL_GUESTS = 20;
@@ -53,7 +53,7 @@ export function getTimeSlots(): {
   evening: string[];
 } {
   const slots: string[] = [];
-  for (let mins = 9 * 60; mins <= 23 * 60; mins += 30) {
+  for (let mins = 7 * 60 + 30; mins <= 19 * 60 + 30; mins += 30) {
     const h = String(Math.floor(mins / 60)).padStart(2, "0");
     const m = String(mins % 60).padStart(2, "0");
     slots.push(`${h}:${m}`);

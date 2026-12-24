@@ -75,7 +75,7 @@ export const POLICY_PAGES: CmsPageRecord[] = [
         <ul>
           <li><strong>Tên doanh nghiệp:</strong> Công ty TNHH Thẩm Mỹ Viện Quốc Tế Danama – Nha khoa Quốc tế Danama</li>
           <li><strong>Địa chỉ trụ sở:</strong> 274 Đường 2 Tháng 9, Phường Hòa Cường, TP. Đà Nẵng, Việt Nam</li>
-          <li><strong>Hotline CSKH:</strong> 0766780495 · <strong>Email:</strong> thammyviennhakhoaquoctedanama@gmail.com</li>
+          <li><strong>Hotline CSKH:</strong> 0935668313 · <strong>Email:</strong> thammyviennhakhoaquoctedanama@gmail.com</li>
         </ul>
       `,
       en: `
@@ -86,7 +86,7 @@ export const POLICY_PAGES: CmsPageRecord[] = [
           <li>Providing responsive front-desk assistance before and after your spa session.</li>
         </ul>
         <h2>2. Zero Third-Party Sale</h2>
-        <p>We <strong>never sell, rent, or trade</strong> guest contact information. You may request access, edits, or deletion of your booking data at any time via <strong>thammyviennhakhoaquoctedanama@gmail.com</strong> or <strong>0766780495</strong> (processed within 3 business days).</p>
+        <p>We <strong>never sell, rent, or trade</strong> guest contact information. You may request access, edits, or deletion of your booking data at any time via <strong>thammyviennhakhoaquoctedanama@gmail.com</strong> or <strong>0935668313</strong> (processed within 3 business days).</p>
         <h2>3. Data Controller</h2>
         <p><strong>Công ty TNHH Thẩm Mỹ Viện Quốc Tế Danama – Nha khoa Quốc tế Danama</strong> · 274 2 Thang 9 Street, Hoa Cuong Ward, Da Nang City, Vietnam.</p>
       `,
@@ -110,14 +110,14 @@ export const POLICY_PAGES: CmsPageRecord[] = [
         <h2>1. Quy trình đặt dịch vụ</h2>
         <ul>
           <li><strong>Bước 1 – Lựa chọn liệu trình:</strong> Chọn dịch vụ spa/massage và thời lượng phù hợp (60, 70, 90, 120 hoặc 180 phút).</li>
-          <li><strong>Bước 2 – Chọn cơ sở & khung giờ:</strong> Chọn 274 Đường 2 Tháng 9, Đà Nẵng, ngày và giờ hẹn (9:00 – 23:00).</li>
+          <li><strong>Bước 2 – Chọn cơ sở & khung giờ:</strong> Chọn 274 Đường 2 Tháng 9, Đà Nẵng, ngày và giờ hẹn (7:30 – 19:30).</li>
           <li><strong>Bước 3 – Nhập thông tin liên hệ:</strong> Điền họ tên, số điện thoại và email để lễ tân giữ phòng.</li>
           <li><strong>Bước 4 – Nhận mã xác nhận:</strong> Email xác nhận chi tiết gồm Mã đặt chỗ (Booking Code), danh sách liệu trình và địa chỉ cơ sở.</li>
         </ul>
         <h2>2. Chính sách giao nhận điện tử</h2>
         <ul>
           <li>Danama Spa thực hiện gửi xác nhận dưới dạng vé điện tử (E-voucher / Booking Confirmation) qua email trong vòng <strong>05 phút</strong> (tối đa 30 phút vào giờ cao điểm).</li>
-          <li>Mọi hỗ trợ cấp lại mã xác nhận xin liên hệ Hotline <strong>0766780495</strong> hoặc <strong>thammyviennhakhoaquoctedanama@gmail.com</strong>.</li>
+          <li>Mọi hỗ trợ cấp lại mã xác nhận xin liên hệ Hotline <strong>0935668313</strong> hoặc <strong>thammyviennhakhoaquoctedanama@gmail.com</strong>.</li>
         </ul>
       `,
       en: `
@@ -125,12 +125,12 @@ export const POLICY_PAGES: CmsPageRecord[] = [
         <h2>1. Booking Workflow</h2>
         <ul>
           <li><strong>Step 1 – Select Treatments:</strong> Pick your preferred massage, facial, head spa, or combo and duration.</li>
-          <li><strong>Step 2 – Pick Branch & Time:</strong> Choose 274 2 Thang 9 Street, Da Nang and an available slot between 9:00 AM and 11:00 PM.</li>
+          <li><strong>Step 2 – Pick Branch & Time:</strong> Choose 274 2 Thang 9 Street, Da Nang and an available slot between 7:30 AM and 7:30 PM.</li>
           <li><strong>Step 3 – Guest Details:</strong> Enter your name, phone number, and optional email/messaging handle.</li>
           <li><strong>Step 4 – Electronic Confirmation:</strong> Receive your Booking Code and appointment summary electronically (typically within 5 minutes).</li>
         </ul>
         <h2>2. Support</h2>
-        <p>Need help modifying your appointment? Reach our front desk daily at <strong>0766780495</strong> or <strong>thammyviennhakhoaquoctedanama@gmail.com</strong>.</p>
+        <p>Need help modifying your appointment? Reach our front desk daily at <strong>0935668313</strong> or <strong>thammyviennhakhoaquoctedanama@gmail.com</strong>.</p>
       `,
     },
   },
@@ -162,7 +162,7 @@ export const POLICY_PAGES: CmsPageRecord[] = [
           <li><strong>Đổi sang liệu trình khác:</strong> Hỗ trợ khi thông báo trước tối thiểu 24 giờ với liệu trình có giá trị tương đương hoặc cao hơn.</li>
         </ul>
         <h2>3. Liên hệ hỗ trợ</h2>
-        <p>Vui lòng cung cấp Booking Code qua Hotline <strong>0766780495</strong> hoặc email <strong>thammyviennhakhoaquoctedanama@gmail.com</strong>.</p>
+        <p>Vui lòng cung cấp Booking Code qua Hotline <strong>0935668313</strong> hoặc email <strong>thammyviennhakhoaquoctedanama@gmail.com</strong>.</p>
       `,
       en: `
         <p>To help our therapists prepare each private suite thoughtfully, please review our cancellation and rescheduling guidelines below.</p>
@@ -178,7 +178,7 @@ export const POLICY_PAGES: CmsPageRecord[] = [
           <li><strong>Within 24 hours:</strong> 10% rescheduling fee applies.</li>
         </ul>
         <h2>3. Contact Desk</h2>
-        <p>Quote your Booking Code via <strong>0766780495</strong> or <strong>thammyviennhakhoaquoctedanama@gmail.com</strong>.</p>
+        <p>Quote your Booking Code via <strong>0935668313</strong> or <strong>thammyviennhakhoaquoctedanama@gmail.com</strong>.</p>
       `,
     },
   },
